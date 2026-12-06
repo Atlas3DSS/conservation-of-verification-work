@@ -91,15 +91,27 @@ def main() -> int:
             raise AssertionError(f"Public mirror SHA256 mismatch: {row['public_mirror_path']}")
         json.loads(mirror.read_text(encoding="utf-8"))
 
-    # 4. Exact pre-locked Shannon surprisal & Brier score
+    # 4. Exact pre-locked Shannon surprisal, prior entropy, miscalibration tax & Brier score
+    def h2(p: float) -> float:
+        return -(p * math.log2(p) + (1.0 - p) * math.log2(1.0 - p))
+
     priors_4 = [0.65, 0.55, 0.70, 0.75]
     priors_6 = priors_4 + [0.70, 0.75]
+    h_indep_4 = sum(h2(p) for p in priors_4)
+    h_indep_6 = sum(h2(p) for p in priors_6)
+    h_corr_4 = max(h2(0.65), h2(0.55)) + h2(0.70) + h2(0.75)
+    h_corr_6 = h_corr_4 + h2(0.70) + h2(0.75)
     bits_4 = sum(-math.log2(1.0 - p) for p in priors_4)
     bits_6 = sum(-math.log2(1.0 - p) for p in priors_6)
     brier_4 = sum(p * p for p in priors_4) / len(priors_4)
     brier_6 = sum(p * p for p in priors_6) / len(priors_6)
+    check_close("h_indep_4", h_indep_4, 3.6194, 1e-4)
+    check_close("h_indep_6", h_indep_6, 5.3120, 1e-4)
+    check_close("h_corr_4", h_corr_4, 2.6853, 1e-4)
+    check_close("h_corr_6", h_corr_6, 4.3779, 1e-4)
     check_close("bits_4", bits_4, 6.4035, 1e-4)
     check_close("bits_6", bits_6, 10.1405, 1e-4)
+    check_close("tax_6", bits_6 - h_indep_6, 4.8285, 1e-4)
     check_close("brier_4", brier_4, 0.4444, 1e-4)
     check_close("brier_6", brier_6, 0.4717, 1e-4)
 
@@ -199,9 +211,31 @@ def main() -> int:
     ):
         json.loads((REPO / base_json).read_text())
 
+    # 10b. Verify summed measured net NVML energy & kJ/bit across the 4 GPU studies
+    j13_net = sum(
+        cd["nvml"]["net_joules"]
+        for qd in r13["heldout_eval"].values()
+        for cd in qd.values()
+        if isinstance(cd, dict) and "nvml" in cd
+    )
+    j15_net = sum(av["arm_nvml"]["net_joules"] for av in pa15.values())
+    j17_net = sum(md["arm_nvml"]["net_joules"] for md in by_slug.values())
+    j18_fr = sum(v["all"]["total_net_joules"] for v in r18["fresh_blind_primary"]["voters"].values())
+    j18_rp = sum(v["all"]["total_net_joules"] for v in r18["replication_diagnostic"]["voters"].values())
+    j18_a2_fr = r18["fresh_blind_primary"]["by_slice"]["all"]["arm2_correlated_same_model_3of4"]["total_net_joules"]
+    j18_a2_rp = r18["replication_diagnostic"]["by_slice"]["all"]["arm2_correlated_same_model_3of4"]["total_net_joules"]
+    j18_m1_fr = r18["fresh_blind_primary"]["voters"]["m1_qwen25_7b"]["all"]["total_net_joules"]
+    j18_m1_rp = r18["replication_diagnostic"]["voters"]["m1_qwen25_7b"]["all"]["total_net_joules"]
+    j18_net = (j18_fr + j18_a2_fr - j18_m1_fr) + (j18_rp + j18_a2_rp - j18_m1_rp)
+    tot_gpu_j = j13_net + j15_net + j17_net + j18_net
+    check_close("tot_gpu_kj", tot_gpu_j / 1e3, 1508.1, 0.2)
+    check_close("kj_per_bit_indep", (tot_gpu_j / h_indep_4) / 1e3, 416.7, 0.2)
+    check_close("kj_per_bit_corrA", (tot_gpu_j / h_corr_4) / 1e3, 561.6, 0.2)
+
     # 11. Exact token presence in PAPER & README
     required_tokens = [
-        "10.1405", "0.4717", "6.4035", "0.4444", "1.4382x", "1.91%", "82.4%",
+        "10.1405", "0.4717", "6.4035", "0.4444", "5.3120", "4.3779", "+4.8285",
+        "416.7", "561.6", "1,508.1", "2.1651", "1.4382x", "1.91%", "82.4%",
         "0.4929x", "0.4819x", "46.029%", "1.6494x", "+8.50", "13.41%", "74.69%",
         "2.35%", "-86.68%", "n_unique = 1", "+78.35", "-82.95%", "0.239", "-0.0279",
         "0.0023 J/check", "certifies_zero_unknowns = false",

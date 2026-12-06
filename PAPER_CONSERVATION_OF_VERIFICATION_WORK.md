@@ -21,6 +21,21 @@ Prior to reading any result, we locked primary pass probabilities (`0.55–0.75`
 
 **Totals across the 4 GPU bets:** `0/4` UP (`p_joint = 1.1812%`, `6.4035` bits, mean Brier `0.4444`). **Totals across all 6 bets:** `0/6` (`p_joint = 0.0886%`, `10.1405` bits, mean Brier `0.4717`).
 
+### 1.1 Shannon Entropy Harvested, Miscalibration Tax, and Energy per Bit
+Six binary verdicts carry at most `6.0000` bits of channel capacity by Shannon's source coding theorem. Realized surprisal (`10.1405` bits) exceeds `6.0000` bits strictly because of our prior miscalibration penalty:
+
+| Information Metric | 4 GPU Fuses (`F13, F15, F17, F18`) | All 6 Fuses (`+ F19, F20`) | Meaning |
+|---|---:|---:|---|
+| Hard binary channel cap | `4.0000` bits | `6.0000` bits | Upper bound on binary switch output |
+| Prior Shannon entropy `H(Y)` (independent) | **`3.6194` bits** | **`5.3120` bits** | Expected bits at locked priors (`0.55–0.75`) |
+| Prior entropy (worst-case Group-A correlation) | **`2.6853` bits** | **`4.3779` bits** | Lower bound if `F13` and `F15` (`Qwen4-35B`) are `100%` coupled |
+| Realized surprisal `-log2 P(y)` | `6.4035` bits | `10.1405` bits | Cross-entropy loss (`H(Y) + miscalibration tax`) |
+| Overconfidence miscalibration tax (`S - H`) | `+2.7841` bits | **`+4.8285` bits** | Penalty for betting `0.55–0.75` and going `0/6` |
+
+Updating a moderate Beta prior centered on our mean prior `0.683` (`Beta(6.83, 3.17)`, `n0 = 10`) on `0/6` (`0/5` conservative Group-A) yields **`2.1651` bits** (`1.7238` bits conservative) of Bayesian KL information gain on calibration, shifting posterior mean from `0.683` to `0.427` (`0.456`). Under a weak prior (`Beta(2.05, 0.95)`, `n0 = 3`), KL gain is **`2.6015` bits** (`2.2613` bits conservative), shifting posterior mean to `0.228` (`0.256`).
+
+Across the four GPU studies, summed measured net NVML energy totaled **`1,508.1` kJ (`1.508` MJ / `0.419` kWh)**: Study 1336 held-out evaluation `297.3` kJ, Study 1339 four arms `303.7` kJ, Study 1341 three models `15.7` kJ, and Study 1334b unique voter runs `891.3` kJ. That equals **`416.7` kJ/bit** independent (`561.6` kJ/bit worst-case Group-A), roughly `1.49e+26x` the Landauer floor (`2.805e-21` J/bit). By contrast, the two CPU 1-bit rooms (`F19` and `F20`) delivered `1.6926` bits in roughly `2` seconds of CPU work (`< 200` J). Unarmed Stage-2 continuous diagnostics add exploratory insight beyond `[4.38, 5.31]` pre-locked binary bits without counting toward pre-registered channel capacity.
+
 ### Integrity and Physical-Telemetry Verification
 All four GPU runs passed independent read-only audits (`0/6` forensic rigging shadows triggered):
 - **GPU-invariant matrix checksum (Study 1341 vs Study 1333):** `Lyra-326M-Instruct` weight-only QK skew measured **`46.029%`** on RTX 4090 vs **`46.03%`** on V100 (`0.00 pp` cross-GPU drift).
