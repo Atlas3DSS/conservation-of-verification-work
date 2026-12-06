@@ -231,11 +231,17 @@ def main() -> int:
     check_close("tot_gpu_kj", tot_gpu_j / 1e3, 1508.1, 0.2)
     check_close("kj_per_bit_indep", (tot_gpu_j / h_indep_4) / 1e3, 416.7, 0.2)
     check_close("kj_per_bit_corrA", (tot_gpu_j / h_corr_4) / 1e3, 561.6, 0.2)
+    tier1_kj_b = (j17_net / h2(0.70)) / 1e3
+    tier2_kj_b = ((j13_net + j15_net + j18_net) / (h2(0.65) + h2(0.55) + h2(0.75))) / 1e3
+    check_close("tier1_kj_per_bit", tier1_kj_b, 17.9, 0.1)
+    check_close("tier2_kj_per_bit", tier2_kj_b, 545.0, 0.2)
+    check_close("tier2_over_tier1", tier2_kj_b / tier1_kj_b, 30.5, 0.2)
 
     # 11. Exact token presence in PAPER & README
     required_tokens = [
         "10.1405", "0.4717", "6.4035", "0.4444", "5.3120", "4.3779", "+4.8285",
-        "416.7", "561.6", "1,508.1", "2.1651", "1.4382x", "1.91%", "82.4%",
+        "416.7", "561.6", "1,508.1", "2.1651", "17.9", "545.0", "30.5x",
+        "1.4382x", "1.91%", "82.4%",
         "0.4929x", "0.4819x", "46.029%", "1.6494x", "+8.50", "13.41%", "74.69%",
         "2.35%", "-86.68%", "n_unique = 1", "+78.35", "-82.95%", "0.239", "-0.0279",
         "0.0023 J/check", "certifies_zero_unknowns = false",

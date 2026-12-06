@@ -34,7 +34,24 @@ Six binary verdicts carry at most `6.0000` bits of channel capacity by Shannon's
 
 Updating a moderate Beta prior centered on our mean prior `0.683` (`Beta(6.83, 3.17)`, `n0 = 10`) on `0/6` (`0/5` conservative Group-A) yields **`2.1651` bits** (`1.7238` bits conservative) of Bayesian KL information gain on calibration, shifting posterior mean from `0.683` to `0.427` (`0.456`). Under a weak prior (`Beta(2.05, 0.95)`, `n0 = 3`), KL gain is **`2.6015` bits** (`2.2613` bits conservative), shifting posterior mean to `0.228` (`0.256`).
 
-Across the four GPU studies, summed measured net NVML energy totaled **`1,508.1` kJ (`1.508` MJ / `0.419` kWh)**: Study 1336 held-out evaluation `297.3` kJ, Study 1339 four arms `303.7` kJ, Study 1341 three models `15.7` kJ, and Study 1334b unique voter runs `891.3` kJ. That equals **`416.7` kJ/bit** independent (`561.6` kJ/bit worst-case Group-A), roughly `1.49e+26x` the Landauer floor (`2.805e-21` J/bit). By contrast, the two CPU 1-bit rooms (`F19` and `F20`) delivered `1.6926` bits in roughly `2` seconds of CPU work (`< 200` J). Unarmed Stage-2 continuous diagnostics add exploratory insight beyond `[4.38, 5.31]` pre-locked binary bits without counting toward pre-registered channel capacity.
+Across the four GPU studies, summed measured net NVML energy totaled **`1,508.1` kJ (`1.508` MJ / `0.419` kWh)**: Study 1336 held-out evaluation `297.3` kJ, Study 1339 four arms `303.7` kJ, Study 1341 three models `15.7` kJ, and Study 1334b unique voter runs `891.3` kJ. That equals **`416.7` kJ/bit** independent (`561.6` kJ/bit worst-case Group-A), roughly `1.49e+26x` the Landauer floor (`2.805e-21` J/bit). Unarmed Stage-2 continuous diagnostics add exploratory insight beyond `[4.38, 5.31]` pre-locked binary bits without counting toward pre-registered channel capacity.
+
+### 1.2 Three-Tier Energy per Bit, No Free Lunch, and Minimal Viable Proxy Size
+Comparing energy per pre-locked harvested bit across our six studies exposes a steep three-tier cost ladder, alongside three hard no-free-lunch limits that prevent naive cheap-proxy substitution:
+
+| Discovery Tier | Studies | Net Energy / Prior Entropy `H2(p)` | Cost per Bit | Relative vs Tier 1 |
+|---|---|---:|---:|---:|
+| **Tier 0: Static archive CPU 1-bit rooms** | `F19`, `F20` | `< 0.2` kJ (`~2 s` CPU wall bound, not RAPL-metered) / `1.6926` b | `~0.1` kJ/bit | `~0.006x` |
+| **Tier 1: Small-model GPU probe (`0.3–0.4B`, RTX 4090)** | `F17` | `15.7` kJ / `0.8813` b | **`17.9` kJ/bit** | `1.0x` |
+| **Tier 2: Large-model GPU sweeps (`3B–35B`, V100)** | `F13` (`318.3`), `F15` (`305.9`), `F18` (`1,098.7`) | `1,492.3` kJ / `2.7381` b | **`545.0` kJ/bit** | **`30.5x`** |
+
+Three strict no-free-lunch boundaries govern this ladder:
+1. **Unbilled upstream data-generation cost:** Tier 0 looks roughly `3,500x` cheaper locally only because external astronomers (`12.5` years of NANOGrav radio timing plus HST/Pan-STARRS surveys) and Solana validators already paid megawatt-hours to generate those public archives. Reusing public data amortizes existing energy; it creates zero free energy.
+2. **Non-interchangeable hardware substrate:** Static CPU archive checks cannot measure live GPU re-prefill taxes (Study 1339) or multi-model sycophancy deadlocks (Study 1334b). In addition, Tier 0 energy is a `~2 s` wall-time upper bound rather than a RAPL hardware integral.
+3. **Minimal viable proxy size and distance boundaries:** Testing cheaply at Tier 0 or Tier 1 (`30.5x` lower cost per bit than Tier 2) remains valid only while the proxy stays on the same side of three phase walls:
+   - *Competence floor:* A `300M` model scoring near `0%` on `GSM8K`/`HumanEval+` cannot measure `7B` blind disagreement deadlocks (Study 1334b); minimal viable proxy size is the smallest model with non-degenerate baseline competence on the target task.
+   - *Roofline and memory-tier crossing:* A `326M` model runs HBM/cache-resident at `49.2` W, whereas a `35B` MoE spans `32` GiB HBM plus host-RAM/NVMe paging (Study 1336, Study 1339); offload and serving proxies must cross the same memory tier.
+   - *Architecture, precision, and calibration seams:* Crossing `RMSNorm` to `LayerNorm+bias`, `FP16` to `BF16` (`Lyra-326M-Instruct` head anisotropy itself shifted `+19.7%` from `78.78` on V100 FP16 in Study 1333 to `94.28` on RTX 4090 BF16 in Study 1341 while weight-only QK curl stayed `46.03%` vs `46.029%`), or raw photometry to pre-calibrated `MU_SH0ES` (Study 1345 `F20`) breaks direct transfer.
 
 ### Integrity and Physical-Telemetry Verification
 All four GPU runs passed independent read-only audits (`0/6` forensic rigging shadows triggered):
