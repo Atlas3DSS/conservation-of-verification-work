@@ -1,0 +1,141 @@
+{
+  "schema_version": "atlas-post-unseal-formalized-statements-falsies-v1",
+  "artifact_id": "FORMALIZED_CONSERVATION_STATEMENTS_AND_FALSIES_1348",
+  "created_utc": "2026-12-06T02:13:00Z",
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "absence_of_alarm_is_not_proof_of_completeness": true,
+  "unseal_disposition": "WORLD_1_ALL_FALSE (0/6 UP; 10.1405 bits total surprisal; mean Brier 0.4717; 0/6 Forensic Rigging Shadows triggered; NO_NARRATED_VICTORY obeyed strictly)",
+  "pre_unseal_12_seal_chain_untouched": {
+    "seal01_batch_f13_f15_f17_f18": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+    "seal02_three_world_contingency": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+    "seal03_extreme_tails_0p1pct": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+    "seal04_forensic_rigging_shadows": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+    "seal05_cross_domain_statements_s01_s12": "61c00ceca5dfb8b2563a8184ed437517231b0108decc19ae18dd0edefe4c4ac8",
+    "seal06_45_pokie_hypotheses": "9a0963a26df91a7048de19eaba4d192c85de8299d5958b463e3f6ea84959be66",
+    "seal07_1bit_oracle_fuses_f19_f20": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b",
+    "seal08_6op_falsies_and_1bit_stack": "71bfc099eb439fe0c0dcf1c18937311acb13f53df69b5924e116bfe844e54d41",
+    "seal09_99_hostile_falsies_11op_master": "113e99006b23f78d307c506dc1873d0432170580eb29b599639996abc80999b2",
+    "seal10_12_armed_statements_s13_s24": "70e0fc2f65695851cfa62ff27d35285c2015da3cdf7000ca2aadc435a0e3c194",
+    "seal11_f00_reality_slap_meta_falsie": "e3c849825f6e6351c950ecce0e81281067a14999804210424ad270319120bed3",
+    "seal12_s00_reality_slap_statement": "d22e6c4eacb38d13f03db125825333abf3a2a31f865e99e704ca2eef6e245bd6"
+  },
+  "formalized_statements": [
+    {
+      "id": "S_25_CONSERVATION_OF_VERIFICATION_WORK",
+      "claim": "Adding a heuristic gate in front of a stochastic language model does not eliminate verification work; it shifts cost across three accounts: (1) hidden error from correlated or sycophantic early exits, (2) throwaway probe/re-prefill overhead on escalated queries, or (3) honest wall-clock verification energy. Total physical energy per verified correct answer decreases without hiding error only via zero-copy state reuse (e.g., LayerSkip early-layer KV sharing or multi-token speculative verification) or exact O(1) out-of-weights closed checks.",
+      "empirical_anchors": [
+        "Study 1334 vs 1334b: removing prompted sycophancy (73.1% -> 13.41%) cut confident hallucinations 3.0x (25.5% -> 8.5%) while raising wall-clock NVML cost from 1.280x to 1.6494x baseline.",
+        "Study 1339: throwaway T=1 probing + T=3 re-prefill on 49/70 escalated items (+7,586.6 J) erased 82.4% of 21 skipped savings (9,210.4 J), leaving 1.91% net energy reduction.",
+        "Study 1336: zero-copy MTP + lazy table offload cut net Joules/solve by -16.0% to -20.3% at 1.4382x mean speedup with accuracy within [-1.0, +0.5] pp.",
+        "Study 1314 & 1338b: out-of-weights exact lookup ran at 0.0023 J/check (-1.3% net 35B energy) with 0/48 closed-rule escapes (95% UB 7.4%) and 30,149/30,149 Merkle integrity."
+      ],
+      "literature_backdoor_confirmations": [
+        "Estornell & Liu (NeurIPS 2024): Multi-LLM debate premature convergence via sycophancy and social conformity.",
+        "Chen et al. (NeurIPS 2024): Non-monotonic scaling laws and cost explosion in compound LLM inference.",
+        "Elhoushi et al. (ACL 2024, LayerSkip): Early-exit savings depend on sequential layer execution and zero-copy KV cache reuse."
+      ],
+      "kill_rule": "A two-pass throwaway-probe heuristic or prompt-only verifier simultaneously achieves <= 1.25x baseline wall NVML Joules, < 20% blind false-agreement on Model-1 errors, and >= +5.0 NetScore over correlated voting on an unseen blind split without KV reuse or external exact storage."
+    },
+    {
+      "id": "S_26_SYCOPHANCY_COST_CONSERVATION",
+      "claim": "In adaptive multi-model verification cascades, reviewer sycophancy acts as a concealed compute subsidy: prompting Model 2 with Model 1's draft causes false early agreement at Stage 1, artificially lowering wall energy while leaking wrong answers. Enforcing strict blind isolation exposes the true disagreement rate and converts hidden hallucination cost into measurable escalation energy.",
+      "empirical_anchors": [
+        "Study 1334 (prompted M2): 73.1% false agreement on M1-wrong items -> 1.280x adaptive NVML cost.",
+        "Study 1334b (blind M2, FRESH_BLIND_320, 0/0/0 overlaps): 13.41% (11/82) blind false agreement -> 74.69% (239/320) Stage-2 escalation -> 1.6494x adaptive NVML cost, while beating correlated 3-of-4 by +8.50 NetScore (p=0.008991) and cutting confident hallucinations 3.0x (25.5% -> 8.5%)."
+      ],
+      "literature_backdoor_confirmations": [
+        "Estornell & Liu (NeurIPS 2024)",
+        "Chen et al. (NeurIPS 2024)"
+      ],
+      "kill_rule": "Switching an adaptive cascade from prompted to strictly blind Stage-1 review lowers false agreement by >= 30 pp without increasing Stage-2 escalation rate or total NVML energy on held-out hard queries."
+    },
+    {
+      "id": "S_27_THROWAWAY_PROBE_BREAKEVEN_LAW",
+      "claim": "Any two-pass selective compute router that discards its initial probe pass before re-prefilling a heavier arm achieves positive net wall-electricity savings if and only if escalation rate r_esc < S_skip / (S_skip + C_throwaway). When r_esc exceeds 0.50 and prefill dominates single-sequence wall time, throwaway probing collapses on measured NVML Joules even if nominal FLOPs look favorable.",
+      "equation": "Net_Saved_J = (1 - r_esc) * S_skip - r_esc * C_throwaway > 0  <=>  r_esc < S_skip / (S_skip + C_throwaway)",
+      "empirical_anchors": [
+        "Study 1339 (Qwen4-35B-A3B Loop4-HC): r_esc = 49/70 = 70.0%, S_skip_total = 9,210.4 J across 21 items, C_throwaway_total = 7,586.6 J across 49 items -> 82.4% of gross savings erased -> 1.91% whole-arm NVML reduction (COLLAPSE_FLAT)."
+      ],
+      "literature_backdoor_confirmations": [
+        "Elhoushi et al. (ACL 2024, LayerSkip): KV reuse eliminates throwaway re-prefill.",
+        "Dekoninck et al. (2024): Cascade routing wasted cheap-pass energy on escalated queries."
+      ],
+      "kill_rule": "A throwaway-probe router with r_esc >= 0.65 achieves >= 20% wall-to-wall NVML Joule savings over uniform deep execution without zero-copy KV/prefix reuse."
+    },
+    {
+      "id": "S_28_ANISOTROPY_NONTRANSPORT_VS_RELATIVE_INVARIANTS",
+      "claim": "Absolute width-normalized hidden-state anisotropy (median_anisotropy / sqrt(d)) does not transport across small clean language model architectures and cannot serve as a universal zero-point constant; by contrast, dimensionless within-model uncertainty rankings (zero-decode first-token entropy H(p1) beating decode stopping-energy) and bilinear QK skew relative to exact finite-n Gaussian null (n-1)/(2n) replicate across distinct norm and residual topologies.",
+      "empirical_anchors": [
+        "Study 1341 (RTX 4090): SmolLM2-360M head anisotropy 0.4929x and Pythia-410M mid anisotropy 0.4819x of Lyra-326M-Instruct (both < 0.50x hard collapse floor).",
+        "Study 1341 replicated invariants: Lyra weight-only QK skew 46.029% (0.00 pp drift vs Study 1333 V100 46.03%), SmolLM2 47.07%, Pythia 47.42%; 3-channel catch 100% vs 25% scalar; H(p1) beat stopping-energy on 3/3 models (+0.1823, +0.1875, +0.2552 AUROC)."
+      ],
+      "literature_backdoor_confirmations": [
+        "Ethayarajh (2019) & Godey et al. (2024): Anisotropy is inherent to self-attention yet varies strongly across models, norms, and training regimes.",
+        "Farquhar et al. (2024, Nature): Pre-generation / semantic entropy detects confabulations reliably."
+      ],
+      "kill_rule": "Across >= 5 distinct pretrained architectures spanning RMSNorm and LayerNorm, absolute width-normalized break anisotropy falls inside [0.67x, 1.50x] of a single reference model without per-model recalibration."
+    },
+    {
+      "id": "S_29_ONE_BIT_ROOM_PATCH5_CARDINALITY_AND_KOFN",
+      "claim": "One-shot 1-bit containment rooms enforce zero-peek anti-retconning discipline reliably (Patches 1-4), yet blind header-only conjunctive AND circuits remain vulnerable to degenerate-column burn traps unless augmented with Patch 5: a pre-burn data-free schema-cardinality guard (exposing n_rows, n_unique, null_frac without target values) plus explicit choice between strict AND (conjunctive hypothesis falsification) and k-of-n hammock combiners (multi-evidence aggregation).",
+      "empirical_anchors": [
+        "Study 1345 F19 (Blind Memecoin Vault): G1 passed (2.35% graduation across 18,223 creates), G3 passed (-86.68% 24h return, 0.106% liquid at 48h), G2 failed solely because melt_memecoin_list.jsonl had n_unique_creators = 1 across 46,139 rows -> 1-shot vault burned on degenerate column.",
+        "Study 1345 F20 (Blind Astro Vault): A1 passed (+78.35 excess kurtosis, 18.03% > 3 sigma), A3 passed (-82.95% RMS on whitening, p=0.000244), A2 genuinely refuted H32/H33 on Pantheon+SH0ES (N=1,580, 13 surveys: KW p=0.239, Spearman(zHD, err) = -0.0279, p=0.268)."
+      ],
+      "literature_backdoor_confirmations": [
+        "Brout et al. (2022, Pantheon+): SuperCal-fragilistic cross-survey calibration removes inter-survey offsets; local peculiar velocities raise low-z dispersion.",
+        "Alam et al. (2021, NANOGrav 12.5-yr): Wideband pulsar red-noise whitening.",
+        "Mancino et al. (arXiv:2512.11850) & arXiv:2608.20271: < 2% Pump.fun graduation and front-loaded mortality."
+      ],
+      "kill_rule": "Header-only blind 1-bit circuits authored without cardinality metadata encounter < 1% degenerate-column aborts across >= 50 heterogeneous external public datasets."
+    }
+  ],
+  "hostile_falsies_attacking_S25_S29": [
+    {
+      "id": "F100_ZERO_COPY_PREFIX_BYPASS_OF_S27",
+      "targets": "S_25 / S_27",
+      "attack": "S_27 collapses if a looped-layer engine shares identical early-layer KV blocks between T=1 and T=3 (LayerSkip-style), dropping C_throwaway near zero and rescuing selective depth even at r_esc = 70%."
+    },
+    {
+      "id": "F101_CALIBRATED_THRESHOLD_RECONVERGENCE_IN_F18",
+      "targets": "S_26",
+      "attack": "F18 reused frozen thresholds calibrated for a sycophantic Stage-1 Diad (0.067 / 0.15). Recalibrating thresholds specifically for blind Stage-1 + cheap abstention on a fresh calibration split could recover <= 1.35x energy while keeping blind accuracy."
+    },
+    {
+      "id": "F102_EARLY_EXIT_MODEL_SIZE_ASYMMETRY",
+      "targets": "S_25 / S_26",
+      "attack": "Using a 10x smaller blind verifier (e.g., 1B verifying 35B) instead of 3B+7B+mini reduces blind verification overhead well below 1.20x even at 75% escalation, unless tiny verifiers fail precision on hard queries."
+    },
+    {
+      "id": "F103_BF16_ULP_CONFOUND_IN_F17_G2",
+      "targets": "S_28 / Study 1341",
+      "attack": "Study 1341 G2 flagged 2/32 Pythia radial flips strictly on exact margin=0.0 BF16 ties due to mixed BF16/FP32 norm paths and topk-vs-argmax tie-breaks; any claim that Pythia genuinely broke radial invariance is false until re-tested in pure FP32."
+    },
+    {
+      "id": "F104_PANTHEON_CONFOUNDING_FROM_PRECALIBRATED_COLUMNS",
+      "targets": "S_29 / Study 1345 F20",
+      "attack": "F20 tested already-calibrated MU_SH0ES columns in Pantheon+SH0ES.dat; raw uncalibrated SALT2 light-curve photometry prior to SuperCal-fragilistic DOES exhibit cross-survey offsets. Refuting H32/H33 applies strictly to published calibrated Pantheon+ outputs, not raw telescopes."
+    },
+    {
+      "id": "F105_MELT_SCHEMA_MISMATCH_NOT_ABSENCE_OF_SYBIL",
+      "targets": "S_29 / Study 1345 F19",
+      "attack": "F19 G2 failed because melt_memecoin_list.jsonl recorded a single constant creator string (n_unique=1), NOT because serial memecoin creators have equal rug rates to 1-launch creators. Claiming Sybil neutrality from F19 is a false negative."
+    },
+    {
+      "id": "F106_CARDINALITY_METADATA_SIDE_CHANNEL",
+      "targets": "S_29 Patch 5",
+      "attack": "Exposing per-column n_unique and null_frac before locking a 1-bit oracle circuit leaks structural bits about the vault (e.g., revealing high missingness or class imbalance) that can bias hypothesis selection unless restricted strictly to non-target structural keys."
+    },
+    {
+      "id": "F107_CLOSED_LOCK_SEMANTIC_GAP",
+      "targets": "S_25",
+      "attack": "Highlighting 0.0023 J/check and 0/48 escapes on closed keys risks Light-Cigarette false security: exact SQLite/Merkle locks never detect unrecorded real-world hazards (e.g., unlabeled allergens or runtime logic bugs like negative invoice totals in Study 1342 v2 Beat 3)."
+    },
+    {
+      "id": "F108_OVERCORRECTION_TO_PESSIMISTIC_PRIORS",
+      "targets": "Calibration after 0/6 (Brier 0.4717)",
+      "attack": "Slashing all future priors down to 0.10 after one 0/6 batch overcorrects on small N=6 (including correlated Group A F13+F15 and one schema-degeneracy burn F19), degrading future Brier score on well-tested Circuit-1 engineering builds."
+    }
+  ]
+}

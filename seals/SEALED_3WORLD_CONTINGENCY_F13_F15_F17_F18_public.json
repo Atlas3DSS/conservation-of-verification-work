@@ -1,0 +1,79 @@
+{
+  "schema_version": "atlas-sealed-3world-contingency-v1",
+  "contingency_id": "SEALED_3WORLD_F13_F15_F17_F18_20261205",
+  "created_utc": "2026-12-05T23:07:00Z",
+  "parent_batch_file": "results/prospective_bubble_fuse_1327/SEALED_BUBBLE_BATCH_F13_F15_F17_F18.json",
+  "parent_batch_sha256": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+  "rule_one": "ZERO_SELF_PSYOP: sealed BEFORE unsealing ANY of F13, F15, F17, F18. Binds interpretation, killed claims, surviving fallout, and exact next engineering action for all three outcomes so post-hoc narrative rescue or victory inflation is blocked.",
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "baseline_prior_math_under_independence": {
+    "priors_up": {
+      "F13": 0.65,
+      "F15": 0.55,
+      "F17": 0.70,
+      "F18": 0.75
+    },
+    "expected_up_count": 2.65,
+    "world1_all_false_0_of_4": {
+      "p_joint": 0.011813,
+      "surprisal_bits": 6.4035
+    },
+    "world2_exact_2_of_4_neutral": {
+      "p_joint": 0.303500,
+      "surprisal_bits": 1.7202
+    },
+    "world3_all_win_4_of_4": {
+      "p_joint": 0.187688,
+      "surprisal_bits": 2.4136
+    },
+    "correlation_caveat": "F13 and F15 share Qwen4-35B-A3B (Group A); positive Group-A coupling raises true tail probabilities for both 0/4 and 4/4 slightly above the independence baseline."
+  },
+  "sealed_worlds": [
+    {
+      "world_id": "WORLD_1_ALL_FALSE",
+      "trigger_condition": "0/4 UP (all four of F13, F15, F17, F18 land HOLD or COLLAPSE_FLAT)",
+      "surprisal_bits_indep": 6.4035,
+      "what_it_means": "Our cross-circuit generalization prior was systematically overconfident across every active frontier: (a) Circuit 0 Lyra zero-point fails cross-specimen invariance (Lyra-326M is an N=1 training/architecture artifact), (b) Circuit 2 blind cross-family Diad fails out-of-sample on FRESH_BLIND_320 even after removing 73.1% anchoring sycophancy and M3 truncation, (c) Circuit 4 zero-decode H(p1) gating fails to separate Loop4-HC reasoning gains from code regressions (or Uniform T=3 breaks our 44.4% depth-tax assumption), and (d) Atlas MTP+lazy PLE serving loses its claimed V100 advantage against Unsloth.",
+      "claims_immediately_killed": [
+        "Universal Circuit-0 Lyra geometric zero-point across small clean model families.",
+        "Adaptive blind cross-family ensembles beating correlated same-model voting out-of-sample at <=1.35x Joules without an external oracle.",
+        "H(p1) as a general-purpose selective compute router for looped-layer sidecars.",
+        "Atlas MTP+PLE V100 speedup/efficiency superiority over Unsloth on Qwen4-35B."
+      ],
+      "hard_fallout_that_survives": [
+        "Strictly closed-state Circuit 1 (ker(check) == 0): SHA-256/Merkle perimeter (Study 1338b F14 30,149/30,149), O(1) SQLite CAS (Study 1314 0.0023 J/lookup), and 3-family zero-drift PLOVL01 static offload (Study 1335 F12).",
+        "The prospective bubble-fuse methodology itself: 6.40 bits of live self-falsification proves the harness kills our own strongest priors instead of confirming them."
+      ],
+      "locked_next_action": "Zero excuse-making or threshold shifting. Publish the full 0/4 collapse batch openly in Atlas3DSS/atlas-falsification-ledger and ledger.json; freeze all heuristic multi-model routing (C2) and selective-looping (C4) claims; pivot engineering strictly to hard Circuit-1 exact memory/verification and raw low-level kernel profiling in atlas-ingine."
+    },
+    {
+      "world_id": "WORLD_2_NET_NEUTRAL_MIXED",
+      "trigger_condition": "1/4 to 3/4 UP (centered on 2/4 exact neutral, p=30.35%, 1.7202 bits) — reality splits along circuit or architecture seams rather than sweeping uniformly",
+      "surprisal_bits_indep": 1.7202,
+      "what_it_means": "The 4+1 architecture is NOT a single monolithic truth; specific seams separate real physical invariants from over-extrapolated heuristics. Diagnostic seam mapping:",
+      "diagnostic_seams": {
+        "seam_A_C0_C2_win_C3_C4_fail": "Calibration zero-point (F17) + blind cross-family soundness (F18) are robust structural laws, while Qwen4-35B looped depth (F15) or V100 MTP+PLE serving (F13) hit concrete hardware/capacity limits. Action: keep C0+C2, drop Loop4-HC depth tricks, profile concrete V100 bottlenecks.",
+        "seam_B_C3_C4_win_C0_C2_fail": "Systems-level offload and selective serving (F13+F15) deliver concrete wins on Qwen4-35B, while Lyra zero-point is architecture-specific (e.g., RMSNorm matches SmolLM2 while LayerNorm Pythia diverges) or blind cross-family voting loses out-of-sample on FRESH_BLIND_320. Action: ship concrete C3/C4 serving wins, narrow C0 strictly to RMSNorm-SwiGLU, drop blind-diad claims.",
+        "seam_C_within_group_split": "F13 != F15 isolates whether the bottleneck is serving kernels vs Loop4-HC H(p1) routing; F17 != F18 isolates calibration invariance vs blind ensemble gain; SmolLM2 != Pythia inside F17 directly exposes a LayerNorm-vs-RMSNorm geometric split."
+      },
+      "hard_fallout_that_survives": [
+        "Exact empirical fault lines between which circuits generalize out-of-sample and which break.",
+        "Higher information gain per Joule than a blind sweep: splits tell us exactly where to cut dead branches and where to double down."
+      ],
+      "locked_next_action": "Promote ONLY the independently audited UP fuse(s) one rung. Record every HOLD/COLLAPSE fuse permanently in ledger.json with zero averaging or 'net positive' spin. Aim the next pre-registered wave directly at the exposed seam (e.g., LayerNorm-vs-RMSNorm geometry or H(p1) routing failure boundary)."
+    },
+    {
+      "world_id": "WORLD_3_ALL_WIN",
+      "trigger_condition": "4/4 UP (all four of F13, F15, F17, F18 clear every pre-locked kill switch under independent read-only audits)",
+      "surprisal_bits_indep": 2.4136,
+      "what_shape_emerges": "A live, hardware-metered 4+1 verified cognitive architecture where EVERY circuit AND its external calibration zero-point hold simultaneously across distinct model families: C0 (Lyra-class zero-point replicated across RMSNorm SmolLM2-360M AND LayerNorm Pythia-410M-deduped on RTX 4090) + C1 (O(1) closed-state Merkle/SQLite/PLOVL01 closure) + C2 (out-of-sample blind cross-family Diad M1 intersect M2 + non-thinking M3 at <=1.35x J, backed by F14 canary lie-probes) + C3 (Atlas MTP+PLE V100 serving beats Unsloth AND selective H(p1) breaks the 1.80x Loop4-HC energy wall) + C4 (static O(1) memory offloaded out of VRAM, dynamic depth and blind escalation gated at zero decode cost via H(p1)).",
+      "mandatory_anti_psyop_guards_still_unproven": [
+        "certifies_zero_unknowns remains FALSE: passing 4 locked benchmark harnesses does not solve open real-world semantics (Break 4) or hostile human-authored edge cases outside the harness.",
+        "The natural-prose multi-hop wall (S6 / H5: 28.57% 1M 4-hop accuracy, case-folding key collisions like port/PORT) remains UNSOLVED.",
+        "4/4 sweep paranoia check: before any public claim, verify that no shared threshold softness or V100/Qwen4 artifact inflated F13+F15 together."
+      ],
+      "locked_next_action": "1) Run a brief shared-bias paranoia audit across all 4 receipts; 2) Push Public Falsification Ledger Commit #6 including BOTH prior collapsed fuses (F4, F6, F8, F9, F10, F16) AND the 4/4 wins so public calibration stays transparent; 3) Wire the unified 4+1 stack (PLOVL01 + zero-decode H(p1) -> selective Loop4-HC + blind Diad + Verified Ledger) directly into our hardest known unsolved wall: S6 / H5 Multi-Hop Natural Prose."
+    }
+  ]
+}

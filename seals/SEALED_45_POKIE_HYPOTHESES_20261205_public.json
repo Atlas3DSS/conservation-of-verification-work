@@ -1,0 +1,75 @@
+{
+  "schema_version": "atlas-sealed-45-pokie-hypotheses-v1",
+  "seal_id": "SEALED_45_POKIE_HYPOTHESES_20261205",
+  "created_utc": "2026-12-06T00:10:00Z",
+  "chained_seals_untouched": {
+    "seal1_batch_f13_f15_f17_f18": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+    "seal2_three_world_contingency": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+    "seal3_extreme_tails_0p1pct": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+    "seal4_forensic_rigging_shadows": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+    "seal5_cross_domain_statements_falsies": "61c00ceca5dfb8b2563a8184ed437517231b0108decc19ae18dd0edefe4c4ac8",
+    "blind_astro_vault_1343": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5"
+  },
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "pokies_reference_set": [
+    "pi", "e", "ln2",
+    "alpha_q0_inv=137.035999177", "mp_over_me=1836.152673426", "alpha_G~5.906e-39",
+    "Landauer>=kTln2", "DPI_and_Shannon_C", "Byzantine_3f+1_and_1-(1-eps)^N"
+  ],
+  "hypotheses": [
+    {"id": "H01", "bucket": "1_surprisal_limit_e_ln2", "claim": "Mean Brier score across the 4 sealed fuses (F13, F15, F17, F18) lands <= 0.25 (beating coin-flip calibration), OR if > 0.25 exposes systematic overconfidence in our 0.55-0.75 UP priors."},
+    {"id": "H02", "bucket": "1_surprisal_limit_e_ln2", "claim": "Total realized Shannon surprisal sum(-log2 p_prior) falls in [2.41, 5.50] bits (mixed or clean sweep), falsifying both extreme tail predictions (TAIL_ALPHA 10.38b and TAIL_BETA 10.70b)."},
+    {"id": "H03", "bucket": "1_surprisal_limit_e_ln2", "claim": "Group A (F13 & F15, both on Qwen4-35B) outcomes correlate more strongly with each other than with Group B (F17) or Group C (F18)."},
+    {"id": "H04", "bucket": "1_surprisal_limit_e_ln2", "claim": "Every non-zero prompt/routing residual failure rate eps > 0 across F13/F15/F18 obeys empirical cumulative failure >= 1 - 1/e (63.2%) once extrapolated to N = ceil(1/eps) independent trials."},
+    {"id": "H05", "bucket": "1_surprisal_limit_e_ln2", "claim": "At least 1 of the 4 sealed fuses lands HOLD or COLLAPSE_FLAT rather than a sterile 4/4 sweep (consistent with our historical ~45% hit rate across F1-F16)."},
+
+    {"id": "H06", "bucket": "2_data_processing_inequality", "claim": "In F15 (Loop4-HC), uniform 3x layer looping adds zero new factual knowledge on closed-book unseen entities (obeying DPI: repeated internal passes cannot create missing external facts)."},
+    {"id": "H07", "bucket": "2_data_processing_inequality", "claim": "In F18 (Blind-Diad), any NetScore gain over Monad comes strictly from error rejection/abstention + independent M2/M3 mutual information, never from post-processing M1's own wrong logits alone."},
+    {"id": "H08", "bucket": "2_data_processing_inequality", "claim": "Across all 4 sealed runs, zero prompt-wrapping or decoding-loop arm matches O(1) external exact lookup on closed-key retrieval accuracy."},
+    {"id": "H09", "bucket": "2_data_processing_inequality", "claim": "Compressing routing signals down to scalar 1-token entropy H(p1) loses multi-hop / structured-reasoning context (DPI bottleneck), capping H(p1) recall strictly below 100%."},
+    {"id": "H10", "bucket": "2_data_processing_inequality", "claim": "In F13, lazy PLOVL01 table lookup preserves exact mutual information (0.000000 KLD / 0 bit diffs vs resident table) when toggled identically."},
+
+    {"id": "H11", "bucket": "3_landauer_thermodynamics", "claim": "Every GPU arm across F13, F15, F17, and F18 obeys integral power conservation |gross_J - mean_W * wall_s| / gross_J <= 0.02."},
+    {"id": "H12", "bucket": "3_landauer_thermodynamics", "claim": "Every measured per-token and per-lookup energy sits >= 10^15x above the Landauer floor k_B T ln 2 (2.805e-21 J/bit), confirming physical silicon dissipation dominates theoretical erasure limits."},
+    {"id": "H13", "bucket": "3_landauer_thermodynamics", "claim": "RTX 4090 (F17) and V100 (F13/F15/F18) show non-zero warm-idle power drift (>= 0.1 W) and syscall polling jitter (effective Hz strictly < 20.000 Hz when target=20 Hz)."},
+    {"id": "H14", "bucket": "3_landauer_thermodynamics", "claim": "In F15, Uniform T=3 (1.80x layer depth/tok) burns >= 1.15x Stock T=1 NVML Joules on at least one slice because token compression stays below the 44.4% physical break-even cliff."},
+    {"id": "H15", "bucket": "3_landauer_thermodynamics", "claim": "In F17, per-token net NVML J/tok across Lyra-326M, SmolLM2-360M, and Pythia-410M tracks parameter/memory-bandwidth scale within 2.0x on the same RTX 4090, exposing any kernel-laziness outlier immediately."},
+
+    {"id": "H16", "bucket": "4_circuit0_lyra_twin_F17", "claim": "In F17 on RTX 4090, Lyra-326M-Instruct reproduces Study 1333's exact weight-only W_Q^T W_K Helmholtz skew energy (46.03% +/- 0.25 pp) independent of GPU change (V100 -> 4090)."},
+    {"id": "H17", "bucket": "4_circuit0_lyra_twin_F17", "claim": "Both SmolLM2-360M and Pythia-410M-deduped measure W_Q^T W_K skew energy in [35%, 55%] — hovering near or slightly below the 50% unstructured random-matrix null baseline (Falsie #1 confirmation)."},
+    {"id": "H18", "bucket": "4_circuit0_lyra_twin_F17", "claim": "Pythia-410M-deduped (LayerNorm + learned bias + parallel residual + 25% RoPE) diverges MORE from Lyra-326M in width-normalized break anisotropy than SmolLM2-360M (RMSNorm + SwiGLU)."},
+    {"id": "H19", "bucket": "4_circuit0_lyra_twin_F17", "claim": "Radial +16||h|| perturbation produces 0.0% argmax flips on RMSNorm models (Lyra-326M, SmolLM2-360M); any >0% flip on Pythia-410M isolates additive bias / LayerNorm eps sensitivity."},
+    {"id": "H20", "bucket": "4_circuit0_lyra_twin_F17", "claim": "Zero-decode Shannon entropy H(p1) beats autoregressive stopping-energy AUROC on ALL 3 small clean specimens in F17 (Lyra, SmolLM2, Pythia), confirming stopping-energy failure is not an overbaking artifact."},
+
+    {"id": "H21", "bucket": "5_circuit2_blind_diad_F18", "claim": "On FRESH_BLIND_320, blind M2 false-agreement rate on M1-wrong items drops strictly below 30% (replicating Study 1334's 73.1% -> 17.2% anchoring removal out-of-sample)."},
+    {"id": "H22", "bucket": "5_circuit2_blind_diad_F18", "claim": "On FRESH_BLIND_320, blind M2 still rejects >= 35% of M1-right hard_hallucination items (the No-Free-Lunch recall tax of blinding), forcing substantial deadlock escalation to M3."},
+    {"id": "H23", "bucket": "5_circuit2_blind_diad_F18", "claim": "Restoring non-thinking M3 visible coverage (>= 70%) improves verifiable slices (GSM8K/HumanEval+) while remaining error-prone on closed-book hard_hallucination (testing whether non-thinking tie-breaking beats abstention)."},
+    {"id": "H24", "bucket": "5_circuit2_blind_diad_F18", "claim": "On REPLICATION_320, M1 Monad raw accuracy matches locked Study 1334 M1 within +/- 1.0 pp, and FRESH_BLIND_320 M1 baseline sits within +/- 8.0 pp of REPLICATION_320 (proving zero split tilting)."},
+    {"id": "H25", "bucket": "5_circuit2_blind_diad_F18", "claim": "Even if F18 clears UP, residual confident-wrong miss rate stays strictly > 5% and blind false-agree stays strictly > 5% (confirming Byzantine/shared-blind-spot non-zero floor)."},
+
+    {"id": "H26", "bucket": "6_circuit3_4_serving_F13_F15", "claim": "In F13, Atlas MTP=ON + lazy PLOVL01 beats Unsloth on V100 throughput/VRAM efficiency, OR if it regresses, cold-page PLE misses on rejected MTP draft tokens explain >50% of the gap."},
+    {"id": "H27", "bucket": "6_circuit3_4_serving_F13_F15", "claim": "In F13, toggle-OFF lazy PLE matches resident weights bit-for-bit (0 logit diffs / 0.0 KLD), preserving Study 1335's zero-drift invariant under live serving."},
+    {"id": "H28", "bucket": "6_circuit3_4_serving_F13_F15", "claim": "In F15, H(p1)-gated Arm3 routes a non-trivial intermediate fraction (15%-85%, neither degenerate 0% nor 100%) to T=3 looping."},
+    {"id": "H29", "bucket": "6_circuit3_4_serving_F13_F15", "claim": "In F15, Uniform T=3 shows a real task-polarity split (gains on GPQA/BBH reasoning vs flat or negative on HumanEval+/IFEval), matching 0xBakeer's published direction."},
+    {"id": "H30", "bucket": "6_circuit3_4_serving_F13_F15", "claim": "In F15, selective H(p1) gating cuts NVML Joules by >= 20% relative to Uniform T=3 while keeping >= 50% of Uniform T=3's reasoning lift."},
+
+    {"id": "H31", "bucket": "7_blind_astro_vault_1343", "claim": "Real astrophysical measurement residuals in blind_astro_noise_vault_1343 reject strict i.i.d. Gaussianity (kurtosis > 3.5 or Shapiro/KS p < 0.01) due to heavy tails and real instrument/selection systematics."},
+    {"id": "H32", "bucket": "7_blind_astro_vault_1343", "claim": "Real astro calibration residuals exhibit strong heteroscedasticity (error bars scale with redshift / brightness / cadence), breaking constant-variance single-threshold detectors."},
+    {"id": "H33", "bucket": "7_blind_astro_vault_1343", "claim": "Cross-survey / cross-instrument systematic offsets in the blind astro vault exceed naive statistical 1/sqrt(N) error bars (mirroring cross-family LLM calibration offsets & Hubble tension vs true constants)."},
+    {"id": "H34", "bucket": "7_blind_astro_vault_1343", "claim": "Applying our Boolean fuse gates (OR / crisp-AND / k-of-n / XOR) to real astro residual anomalies reveals non-zero trade-off curves (no gate reaches 100% recall at 0% FPR on noisy physical observations)."},
+    {"id": "H35", "bucket": "7_blind_astro_vault_1343", "claim": "Empirical scatter of astrophysical standard candles (Pantheon+ distance-modulus residuals ~0.1-0.2 mag) empirically validates calling 1.0 Lyra a 'noisy calibrated reference artifact' rather than an exact cosmic constant."},
+
+    {"id": "H36", "bucket": "8_forensic_rigging_shadows", "claim": "Across all 4 sealed fuses, fewer than 3 primary gates exhibit suspicious caliper threshold-hugging (< 5% clearance margin + p in [0.02, 0.049])."},
+    {"id": "H37", "bucket": "8_forensic_rigging_shadows", "claim": "All 4 sealed fuses pass 100% SHA256SUMS.txt integrity, monotonic LOCK_TIME < job_start chronology, and zero undisclosed pre-lock GPU dry-runs on the eval split in immutable scheduler_jobs history."},
+    {"id": "H38", "bucket": "8_forensic_rigging_shadows", "claim": "Exact algebraic conservation holds to <= 1e-6 on every summary table (sub-slices sum to pooled N; Pythagorean ||A||_F^2 == ||Sym||_F^2 + ||Skew||_F^2 in F17)."},
+    {"id": "H39", "bucket": "8_forensic_rigging_shadows", "claim": "Zero copy-paste/replay NVML traces exist across independent arms (pairwise raw power-trace correlation stays well below 0.9999)."},
+    {"id": "H40", "bucket": "8_forensic_rigging_shadows", "claim": "Every genuine GPU run exhibits real physical friction/warts (nonzero polling jitter, occasional edge ties, imperfect coverage/agreement) rather than a sterile 100%-clean miracle."},
+
+    {"id": "H41", "bucket": "9_cross_domain_survival_and_anti_numerology", "claim": "After poking all 4 fuses + astro vault, Circuit 1 exact closed-state checks remain the ONLY layer hitting 0 observed escapes on closed keys; every stochastic layer keeps a measurable > 0% residual error floor."},
+    {"id": "H42", "bucket": "9_cross_domain_survival_and_anti_numerology", "claim": "Blind isolation (removing cross-channel leakage) produces a larger verified error reduction per Joule than adding prompt length or uniform compute depth."},
+    {"id": "H43", "bucket": "9_cross_domain_survival_and_anti_numerology", "claim": "Every winning mechanism exhibits a measurable two-sided tradeoff corridor (recall vs precision, latency vs VRAM, exit power vs cooperation, energy vs accuracy) with zero free-lunch monotonic dials."},
+    {"id": "H44", "bucket": "9_cross_domain_survival_and_anti_numerology", "claim": "Unsealing all 4 fuses simultaneously exposes at least one concrete cross-circuit mismatch or unexpected friction point that was NOT predicted in our top-level priors (proving non-zero real-world surprise)."},
+    {"id": "H45", "bucket": "9_cross_domain_survival_and_anti_numerology", "claim": "ANTI-NUMEROLOGY CONTROL: Dimensionless physical constants (alpha^-1 = 137.036, mp/me = 1836.15, alpha_G) show ZERO non-spurious structural match to neural weight spectra, circuit counts, or astro residuals after Bonferroni correction (p > 0.05)."}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "pre-unseal-12-seal-chain-v1",
+  "note": "Original byte-exact SHA-256 hashes sealed BEFORE unsealing any of the 6 studies; public mirrors below redact internal hostnames, agent handles, and internal ticket prefixes without changing priors, kill-switches, or formulas.",
+  "seals": [
+    {
+      "original_filename": "SEALED_11_F00_REALITY_SLAP_META_FALSIE_20261205.json",
+      "original_pre_unseal_sha256": "e3c849825f6e6351c950ecce0e81281067a14999804210424ad270319120bed3",
+      "public_mirror_path": "seals/SEALED_11_F00_REALITY_SLAP_META_FALSIE_20261205_public.json",
+      "public_mirror_sha256": "fa443cc7e23ffe2a30900524972065f151ef40330e7e43a86332b7710b515be9"
+    },
+    {
+      "original_filename": "SEALED_12_ARMED_STATEMENTS_S13_S24_20261205.json",
+      "original_pre_unseal_sha256": "70e0fc2f65695851cfa62ff27d35285c2015da3cdf7000ca2aadc435a0e3c194",
+      "public_mirror_path": "seals/SEALED_12_ARMED_STATEMENTS_S13_S24_20261205_public.json",
+      "public_mirror_sha256": "1b583d5bb2cb72295b0555c1113c29feefb2dcba72beed8c837de96e1cfe3c78"
+    },
+    {
+      "original_filename": "SEALED_1BIT_ORACLE_FUSES_F19_F20_20261205.json",
+      "original_pre_unseal_sha256": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b",
+      "public_mirror_path": "seals/SEALED_1BIT_ORACLE_FUSES_F19_F20_20261205_public.json",
+      "public_mirror_sha256": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b"
+    },
+    {
+      "original_filename": "SEALED_3WORLD_CONTINGENCY_F13_F15_F17_F18.json",
+      "original_pre_unseal_sha256": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+      "public_mirror_path": "seals/SEALED_3WORLD_CONTINGENCY_F13_F15_F17_F18_public.json",
+      "public_mirror_sha256": "04d60bd18ed94fd1f1c47337649d9255720b36669ba72942086cf45fdc9389cb"
+    },
+    {
+      "original_filename": "SEALED_45_POKIE_HYPOTHESES_20261205.json",
+      "original_pre_unseal_sha256": "9a0963a26df91a7048de19eaba4d192c85de8299d5958b463e3f6ea84959be66",
+      "public_mirror_path": "seals/SEALED_45_POKIE_HYPOTHESES_20261205_public.json",
+      "public_mirror_sha256": "171684ba793abe6aebf1ea4f0db536eadedf75375e23b2f653bcee6a982a7e54"
+    },
+    {
+      "original_filename": "SEALED_6OP_FALSIES_AND_1BIT_STACK_20261205.json",
+      "original_pre_unseal_sha256": "71bfc099eb439fe0c0dcf1c18937311acb13f53df69b5924e116bfe844e54d41",
+      "public_mirror_path": "seals/SEALED_6OP_FALSIES_AND_1BIT_STACK_20261205_public.json",
+      "public_mirror_sha256": "9140c141ee2828e4ea4d355234ada0001a40375471ca0751388bcdb99187f354"
+    },
+    {
+      "original_filename": "SEALED_99_HOSTILE_FALSIES_11OP_MASTER_20261205.json",
+      "original_pre_unseal_sha256": "113e99006b23f78d307c506dc1873d0432170580eb29b599639996abc80999b2",
+      "public_mirror_path": "seals/SEALED_99_HOSTILE_FALSIES_11OP_MASTER_20261205_public.json",
+      "public_mirror_sha256": "5f1a22a18ff1034ffcdaf1d7a0bdf17a584664778c0c288d97c60e5f6dec6751"
+    },
+    {
+      "original_filename": "SEALED_BUBBLE_BATCH_F13_F15_F17_F18.json",
+      "original_pre_unseal_sha256": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+      "public_mirror_path": "seals/SEALED_BUBBLE_BATCH_F13_F15_F17_F18_public.json",
+      "public_mirror_sha256": "425cd14f3d1a7ca30161217fd247bdb86572bc254e96c0bf41d26b469a15854f"
+    },
+    {
+      "original_filename": "SEALED_CROSS_DOMAIN_STATEMENTS_AND_FALSIES_20261205.json",
+      "original_pre_unseal_sha256": "61c00ceca5dfb8b2563a8184ed437517231b0108decc19ae18dd0edefe4c4ac8",
+      "public_mirror_path": "seals/SEALED_CROSS_DOMAIN_STATEMENTS_AND_FALSIES_20261205_public.json",
+      "public_mirror_sha256": "115d6e8f79ecee50313db849eb29bb20645de16b9a6f2182a68dcf8afe12afef"
+    },
+    {
+      "original_filename": "SEALED_EXTREME_TAILS_0P1PCT_F13_F15_F17_F18.json",
+      "original_pre_unseal_sha256": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+      "public_mirror_path": "seals/SEALED_EXTREME_TAILS_0P1PCT_F13_F15_F17_F18_public.json",
+      "public_mirror_sha256": "ad8b195086168fa6d40b988bd56ee2f51744acff18300fbf7d0fdcd64844f254"
+    },
+    {
+      "original_filename": "SEALED_FORENSIC_RIGGING_SHADOWS_F13_F15_F17_F18.json",
+      "original_pre_unseal_sha256": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+      "public_mirror_path": "seals/SEALED_FORENSIC_RIGGING_SHADOWS_F13_F15_F17_F18_public.json",
+      "public_mirror_sha256": "c883b7df2c8758d1b1363ddc48bd5fc3e7f3c94bfebcc73052b36dced9142659"
+    },
+    {
+      "original_filename": "SEALED_S00_REALITY_SLAP_STATEMENT_20261205.json",
+      "original_pre_unseal_sha256": "d22e6c4eacb38d13f03db125825333abf3a2a31f865e99e704ca2eef6e245bd6",
+      "public_mirror_path": "seals/SEALED_S00_REALITY_SLAP_STATEMENT_20261205_public.json",
+      "public_mirror_sha256": "d22e6c4eacb38d13f03db125825333abf3a2a31f865e99e704ca2eef6e245bd6"
+    }
+  ]
+}

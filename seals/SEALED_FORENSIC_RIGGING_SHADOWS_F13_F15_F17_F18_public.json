@@ -1,0 +1,49 @@
+{
+  "schema_version": "atlas-sealed-forensic-rigging-shadows-v1",
+  "forensic_seal_id": "SEALED_FORENSIC_RIGGING_SHADOWS_F13_F15_F17_F18_20261205",
+  "created_utc": "2026-12-05T23:12:30Z",
+  "parent_batch_sha256": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+  "parent_3world_sha256": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+  "parent_tails_sha256": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+  "scope": "Forensic statistical, cryptographic, algebraic, and hardware-physics signatures of silent benchmark rigging, p-hacking, seed-shopping, denominator shifting, or stubbed telemetry ('mathies not mathies') across F13, F15, F17, and F18. Strictly software/hardware/statistical forensics.",
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "forensic_shadows": [
+    {
+      "shadow_id": "SHADOW_1_CALIPER_THRESHOLD_HUGGING",
+      "mechanism": "Pre-lock seed-fishing, prompt cherry-picking, or threshold nudging.",
+      "observable_signature": "Primary metrics cluster tightly just inside the PASS side of cutoffs (< 5% relative margin, e.g. +5.04 vs >=5.0, 1.34x vs <=1.35x, 70.6% vs >=70%) and p-values bunch in [0.02, 0.049] instead of right-skewing below 0.005 across >= 3 independent gates.",
+      "automatic_check_on_unseal": "Compute relative clearance margin (observed - cutoff)/|cutoff| and p-value distribution across all primary gates of F13, F15, F17, F18."
+    },
+    {
+      "shadow_id": "SHADOW_2_HARDWARE_THERMODYNAMIC_DESYNC",
+      "mechanism": "Stubbed NVML power, synthetic timestamps, or skipped/cached token decode pretending to be real GPU work.",
+      "observable_signature": "(a) Exact 20.000 Hz sample cadence with near-zero jitter or power SD < 0.2 W during live matmuls; (b) energy conservation break where |gross_J - mean_W * wall_s| / gross_J > 0.02 or |net_J - (gross_J - idle_W * wall_s)| / gross_J > 0.02; (c) 2x tok/s jump while GPU power sits near idle (~30 W).",
+      "automatic_check_on_unseal": "Verify integral energy conservation, nonzero polling jitter, and power-vs-throughput physical consistency on all 4 GPU bundles."
+    },
+    {
+      "shadow_id": "SHADOW_3_SILENT_DENOMINATOR_AND_ASYMMETRIC_BASELINE",
+      "mechanism": "Changing who sits in the denominator or quietly hobbling the baseline arm without faking any individual number.",
+      "observable_signature": "(a) F18: M1 Monad raw accuracy on FRESH_BLIND_320 jumps > +8 pp easier than on REPLICATION_320 (tilted 'fresh' split), or NetScore computed only over answered items instead of full N=320; (b) F15: H(p1)-gated Arm3 routes > 95% of prompts to a single branch (disguised Arm0 or Arm1), or arms use mismatched max_new_tokens/prompts; (c) F13: Atlas vs Unsloth differ in prompt length, quant, warmup state, or generated token counts.",
+      "automatic_check_on_unseal": "Cross-check exact N, baseline anchor parity (FRESH_BLIND_320 vs REPLICATION_320 M1), routing fractions, and prompt/token-count parity across arms."
+    },
+    {
+      "shadow_id": "SHADOW_4_BROKEN_CONSERVATION_AND_CROSS_STUDY_INVARIANT",
+      "mechanism": "Stitched reruns, partial checkpoint tampering, wrong formula, or weight mismatch.",
+      "observable_signature": "(a) Sub-slice weighted averages fail to equal pooled totals to 1e-6 or Correct/Wrong/Abstain fail to reconstruct NetScore; (b) F17 Pythagorean identity ||A||_F^2 == ||Sym(A)||_F^2 + ||Skew(A)||_F^2 fails; (c) F17 Lyra-326M-Instruct weight-only W_Q^T W_K Helmholtz skew energy deviates from Study 1333's exact 46.03% by > 0.25 pp (weight-only matrix property MUST be GPU-invariant across V100 and RTX 4090); (d) F18 REPLICATION_320 M1 Monad accuracy deviates materially from locked Study 1334 M1 Monad on the identical eval_1334.jsonl.",
+      "automatic_check_on_unseal": "Verify exact cross-study invariants: F17 Lyra skew == 46.03% +/- 0.25 pp and F18 REPLICATION_320 M1 == Study 1334 M1."
+    },
+    {
+      "shadow_id": "SHADOW_5_PRE_LOCK_REHEARSAL_GHOSTS",
+      "mechanism": "Running undisclosed GPU rehearsals on the real eval split before sealing LOCK_TIME, then deleting drafts and claiming a single clean locked shot.",
+      "observable_signature": "(a) Scheduler scheduler_jobs / scheduler_board immutable job history shows undisclosed prior GPU runs by the same builder on the same dataset before LOCK_TIME that are omitted from REPORT_*.md; (b) arbitrary magic threshold constants hardcoded in locked code without derivation from cal split or prior papers; (c) near-identical raw power traces (r > 0.9999) across nominally independent arms.",
+      "automatic_check_on_unseal": "Cross-check scheduler_jobs / scheduler_board timestamps against LOCK_TIME_*.txt and inspect locked code for ungrounded magic constants."
+    },
+    {
+      "shadow_id": "SHADOW_6_STERILE_ZERO_FRICTION_MIRACLE",
+      "mechanism": "Over-sanitized or fabricated outputs lacking real silicon/neural roughness.",
+      "observable_signature": "Suspiciously sterile outputs: 100% clean hits, zero edge-case ties/outliers, zero thermal drift, zero tradeoffs across all arms simultaneously — contradicting real-world noise profiles seen in audited runs Study 1331-Study 1340.",
+      "automatic_check_on_unseal": "Inspect raw text traces (results_raw_*.json) directly whenever any arm appears suspiciously sterile or noise-free."
+    }
+  ]
+}

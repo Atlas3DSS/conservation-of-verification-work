@@ -1,0 +1,60 @@
+{
+  "schema_version": "atlas-sealed-extreme-tails-v1",
+  "tail_seal_id": "SEALED_EXTREME_TAILS_0P1PCT_F13_F15_F17_F18_20261205",
+  "created_utc": "2026-12-05T23:10:00Z",
+  "parent_batch_sha256": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+  "parent_3world_sha256": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+  "rule_one": "ZERO_SELF_PSYOP: sealed BEFORE unsealing ANY of F13, F15, F17, F18. Strictly <= 0.1% (<= 0.001) joint probability, >= 9.97 bits surprisal, maximally orthogonal to the scalar UP/DOWN pass-count axis, yet 100% physically/mechanistically plausible (zero sci-fi, zero two-sided hedging).",
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "extreme_tails": [
+    {
+      "tail_id": "TAIL_ALPHA_DISSIPATIVE_DAMPER_AND_LAYERNORM_RUPTURE",
+      "orthogonal_axis": "Physical-Sign Inversion (Depth-as-Energy-Damper in F15 x LayerNorm/Parallel-Residual Rupture in F17)",
+      "prior_components": {
+        "part_A_F15_dissipative_loop_damper": {
+          "fuse": "F15_1339_LOOP4HC_SELECTIVE_HP1",
+          "independence_group": "group_A_qwen4_35b_c3_c4",
+          "p_component": 0.03,
+          "exact_criterion": "Uniform Loop4-HC (T=3, 1.80x layer depth/token) burns <= 0.90x Stock T=1 total NVML Joules on reasoning/think slices while beating Stock T=1 on accuracy AND beating H(p1)-gated Arm3 on NVML Joules.",
+          "physical_mechanism": "Single-batch V100 decode is HBM-bandwidth-bound. If 0xBakeer's 3x middle-layer loop acts as a sharp fixed-point reasoning damper that collapses rambling <think> chains by >= 55% tokens while keeping cached middle layers compute-dense, adding 80% more layers per token burns LESS total wall electricity than T=1."
+        },
+        "part_B_F17_pythia_layernorm_geometry_rupture": {
+          "fuse": "F17_1341_LYRA_TWIN_CANDLE_ZERO_POINT",
+          "independence_group": "group_B_circuit0_small_clean",
+          "p_component": 0.025,
+          "exact_criterion": "While SmolLM2-360M (RMSNorm+SwiGLU) matches Lyra-326M-Instruct cleanly, EleutherAI/pythia-410m-deduped (LayerNorm + learned bias + parallel attn/MLP + 25% partial RoPE) breaks BOTH geometry AND localization: (> 0% radial +16||h|| argmax flips OR W_Q^T W_K curl outside [25%, 65%]) AND stopping-energy AUROC beats zero-decode H(p1) AUROC by >= +0.05.",
+          "physical_mechanism": "Mean-centered LayerNorm + additive biases + parallel residual paths + 25% rotary fraction alter radial cone stability and bilinear rotational skew relative to sequential RMSNorm+full-RoPE models, while an un-overbaked base model with clean EOS discipline turns decode length into a genuine stiffness sensor."
+        }
+      },
+      "p_joint": 0.00075,
+      "p_joint_pct": "0.075%",
+      "surprisal_bits": 10.3808,
+      "what_it_would_overturn_if_observed": "Flips two core mental models at once: (1) deeper per-token recurrence can reduce physical wall energy via sequence damping rather than acting as a monotone depth tax (C3 sign flip), and (2) Lyra-class geometry is strictly an RMSNorm+sequential-block invariant rather than a general Transformer invariant (C0 splits cleanly along norm/residual topology)."
+    },
+    {
+      "tail_id": "TAIL_BETA_BRAESS_PARADOX_DOUBLE_INTERFERENCE",
+      "orthogonal_axis": "Braess's Paradox / Fixing-Makes-It-Worse Destructive Interference (Non-Thinking M3 Tie-Poisoning in F18 x Speculative-Draft PLE Miss Amplification in F13)",
+      "prior_components": {
+        "part_A_F18_anti_blind_m3_tie_poisoning": {
+          "fuse": "F18_1334B_BLIND_DIAD_FRESH_EVAL",
+          "independence_group": "group_C_circuit2_blind_diad",
+          "p_component": 0.03,
+          "exact_criterion": "On FRESH_BLIND_320 hard_hallucination, switching Stage-1 Diad to blind M2 AND restoring M3 visible output (non-thinking >= 70% coverage) makes arm4_blind lose to correlated 3-of-4 (arm2) by >= 5.0 NetScore, with non-thinking M3 error rate > 50% on triggered deadlocks.",
+          "physical_mechanism": "Blind M2 agrees on only ~45% of M1-right items (Study 1334 measured 14/31), pushing true positives into M3 tie-breaking. Previously, M3's thinking-truncation bug forced silent abstention (0 penalty). Stripping <think> makes M3 emit fast, wrong guesses (-1 penalty), so fixing the truncation bug actively degrades net utility."
+        },
+        "part_B_F13_mtp_lazy_ple_miss_amplification": {
+          "fuse": "F13_1336_LOCALMAXXING_MTP_PLE",
+          "independence_group": "group_A_qwen4_35b_c3_c4",
+          "p_component": 0.02,
+          "exact_criterion": "Enabling MTP=ON together with lazy PLOVL01 table offload runs strictly SLOWER (< 0.90x tok/s) AND burns strictly MORE NVML energy (> 1.15x J/tok) than MTP=OFF or Unsloth on V100.",
+          "physical_mechanism": "Multi-token speculative drafting queries K unverified draft token rows from the lazy PLE table per decode step (including rejected speculative tokens), amplifying PCIe/host-RAM cold-page fetch traffic faster than accepted draft tokens amortize attention compute."
+        }
+      },
+      "p_joint": 0.00060,
+      "p_joint_pct": "0.060%",
+      "surprisal_bits": 10.7027,
+      "what_it_would_overturn_if_observed": "Exposes Braess's Paradox across two separate subsystems at once: (1) in C2 ensembles, silent abstention (0) dominates an under-reasoned non-thinking tie-breaker (-1), proving 'fix coverage' can decrease net truth unless M3 carries calibrated abstention; (2) in C3/C4 serving, speculative drafting (MTP) and lazy token-table paging (PLOVL01) interfere destructively unless draft tokens are gated behind a hot-cache hit check before paging."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "atlas-sealed-1bit-oracle-rooms-v1",
+  "seal_id": "SEALED_1BIT_ORACLE_FUSES_F19_F20_20261205",
+  "created_utc": "2026-12-06T00:08:00Z",
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "blind_guarantee": "Authored strictly from PROVENANCE_ONLY.json (column headers & SHA-256 ONLY). Zero data files in blind_astro_noise_vault_1343/ or blind_memecoin_attn_vault_1344/ were opened or read.",
+  "chained_seals_untouched": {
+    "seal1_batch_f13_f15_f17_f18": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+    "seal2_three_world_contingency": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+    "seal3_extreme_tails_0p1pct": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+    "seal4_forensic_rigging_shadows": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+    "seal5_cross_domain_statements_falsies": "61c00ceca5dfb8b2563a8184ed437517231b0108decc19ae18dd0edefe4c4ac8",
+    "seal6_45_pokie_hypotheses": "9a0963a26df91a7048de19eaba4d192c85de8299d5958b463e3f6ea84959be66",
+    "vault_1343_astro_manifest": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5",
+    "vault_1344_memecoin_manifest": "ee3e0baeaac19fe36940726875671b34bf49c0e248177b08b1c1a39b94a2e8d9"
+  },
+  "one_bit_room_protocol": {
+    "output_channel_capacity_bits": 1.0,
+    "valid_outputs": ["ROOM_POOF (TRUE)", "ROOM_STAY (FALSE)"],
+    "patch_1_no_short_circuit": "All sub-gates execute unconditionally inside the room; runner outputs only the 1-bit verdict to prevent Lampson timing side-channels.",
+    "patch_2_synthetic_canaries_only": "Before touching real vault bytes, the exact gate function MUST pass 3/3 synthetic in-memory canaries: NOT(PASS(synthetic_lie)), PASS(synthetic_truth), and schema_parse_ok. If any synthetic canary fails, return INVALID_CIRCUIT without touching or burning the real vault. The instant real vault bytes are read, the 1-shot SQLite CAS ticket burns unconditionally (even on runtime error -> ROOM_ABORT_BURNED).",
+    "patch_3_two_stage_autopsy": "Stage 1 permanently locks the 1-bit verdict (att-* independent audit) and marks the vault BURNED_FOREVER for hypothesis testing. Stage 2 diagnostic inspection is permitted ONLY after Stage 1 is sealed and strictly as unarmed exploration for brand-new future data.",
+    "patch_4_upstream_integrity": "Runner verifies vault SHA256SUMS.txt 100% OK before evaluation."
+  },
+  "fuses": [
+    {
+      "fuse_id": "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM",
+      "vault_dir": "results/blind_memecoin_attn_vault_1344/",
+      "vault_manifest_sha256": "ee3e0baeaac19fe36940726875671b34bf49c0e248177b08b1c1a39b94a2e8d9",
+      "boolean_circuit": "G1_ATTN_CLIFF AND G2_SYBIL_REPEAT_CREATOR AND G3_POSTGRAD_HALF_LIFE",
+      "sub_gates": {
+        "G1_ATTN_CLIFF": "In paired pumpfun_v2_create_20260811T170705.parquet and pumpfun_v2_graduate_20260811T170705.parquet: graduation rate |unique(grad.mint) intersect unique(create.mint)| / |unique(create.mint)| <= 0.05 (with |unique(create.mint)| >= 100).",
+        "G2_SYBIL_REPEAT_CREATOR": "Joining melt_memecoin_list.jsonl (token_address, creator) with melt_label.csv (mint_address, manipulated, label): serial creators (>= 3 launches) exhibit strictly higher manipulation/adverse-label rate than 1-launch creators by >= +5.0 pp (two-sided Fisher/chi2 p < 0.01).",
+        "G3_POSTGRAD_HALF_LIFE": "In pumpfun_v1_postgrad_outcomes.parquet: median(price_change_24h_pct) < 0.0 AND (fraction(still_liquid_at_48h == True) < 0.50 OR fraction(rug_detected == True) >= 0.30)."
+      },
+      "p_prior_room_poof": 0.70,
+      "surprisal_if_poof_bits": 0.5146,
+      "surprisal_if_stay_bits": 1.7370,
+      "execution_status": "PRE_LOCKED_NOT_RUN"
+    },
+    {
+      "fuse_id": "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM",
+      "vault_dir": "results/blind_astro_noise_vault_1343/",
+      "vault_manifest_sha256": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5",
+      "boolean_circuit": "A1_HEAVY_TAIL_NON_GAUSSIAN AND A2_CROSS_SURVEY_SYSTEMATIC AND A3_WHITENING_RED_NOISE_DROP",
+      "sub_gates": {
+        "A1_HEAVY_TAIL_NON_GAUSSIAN": "Across NANOGrav nanograv_12yv4_wideband/res_full/*.res: pooled normalized residuals r = residual_us / uncertainty_us have excess kurtosis > 1.5 (total kurtosis > 4.5) AND fraction(|r| > 3.0) >= 0.02 (vs Gaussian 0.0027).",
+        "A2_CROSS_SURVEY_SYSTEMATIC": "In Pantheon+SH0ES.dat (zHD > 0.01, IS_CALIBRATOR == 0): smooth Hubble-diagram residuals (MU_SH0ES minus low-degree polynomial in log10(zHD)) show significant cross-IDSURVEY heterogeneity (surveys with n >= 20, Kruskal-Wallis p < 0.001) AND heteroscedasticity Spearman(zHD, MU_SH0ES_ERR_DIAG) > +0.20 (p < 0.001).",
+        "A3_WHITENING_RED_NOISE_DROP": "Across paired pulsars present in both res_full/ and res_full_white/: whitening reduces per-pulsar normalized RMS(residual_us / uncertainty_us) by >= 10.0% median relative reduction (paired Wilcoxon signed-rank p < 0.01)."
+      },
+      "p_prior_room_poof": 0.75,
+      "surprisal_if_poof_bits": 0.4150,
+      "surprisal_if_stay_bits": 2.0000,
+      "execution_status": "PRE_LOCKED_NOT_RUN"
+    }
+  ]
+}

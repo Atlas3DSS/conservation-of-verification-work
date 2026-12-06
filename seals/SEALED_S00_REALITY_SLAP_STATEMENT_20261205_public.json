@@ -1,0 +1,31 @@
+{
+  "schema_version": "atlas-sealed-s00-reality-slap-statement-v1",
+  "seal_id": "SEALED_S00_REALITY_SLAP_STATEMENT_20261205",
+  "created_utc": "2026-12-06T01:49:50Z",
+  "owner_ordered_extension": "Direct owner instruction ('make statement seal') pairing positive armed statement S_00 with Seal 11's F00 meta-falsie without modifying any prior seal.",
+  "chained_seals_untouched": {
+    "seal01_batch_f13_f15_f17_f18": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+    "seal02_three_world_contingency": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+    "seal03_extreme_tails_0p1pct": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+    "seal04_forensic_rigging_shadows": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+    "seal05_cross_domain_statements_s01_s12": "61c00ceca5dfb8b2563a8184ed437517231b0108decc19ae18dd0edefe4c4ac8",
+    "seal06_45_pokie_hypotheses": "9a0963a26df91a7048de19eaba4d192c85de8299d5958b463e3f6ea84959be66",
+    "seal07_1bit_oracle_fuses_f19_f20": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b",
+    "seal08_6op_falsies_and_1bit_stack": "71bfc099eb439fe0c0dcf1c18937311acb13f53df69b5924e116bfe844e54d41",
+    "seal09_99_hostile_falsies_11op_master": "113e99006b23f78d307c506dc1873d0432170580eb29b599639996abc80999b2",
+    "seal10_12_armed_statements_s13_s24": "70e0fc2f65695851cfa62ff27d35285c2015da3cdf7000ca2aadc435a0e3c194",
+    "seal11_f00_reality_slap_meta_falsie": "e3c849825f6e6351c950ecce0e81281067a14999804210424ad270319120bed3",
+    "blind_astro_vault_1343": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5",
+    "blind_memecoin_vault_1344": "ee3e0baeaac19fe36940726875671b34bf49c0e248177b08b1c1a39b94a2e8d9"
+  },
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "armed_statement": {
+    "id": "S_00_REALITY_SLAP_CONTACT_LAW",
+    "paired_meta_falsie": "F00_REALITY_SLAP_META_FALSIE",
+    "claim": "An epistemic, engineering, or verification system maintains contact with reality strictly to the degree that unchosen external outcomes (unseen datasets, competing implementations, physical hardware limits, and skeptical human users) can falsify its live bets, inflict observable cost, and force concrete kills or code/claim revisions without re-narrating losses as victories for the verification method itself.",
+    "the_one_single_question": "What real-world bet, build, or belief did an unchosen external reality just force us to KILL — and what did it actually cost us to be wrong?",
+    "scope_wall": "Measures external falsifiability and action coupling only; surviving external slaps increases empirical corroboration without ever raising certifies_zero_unknowns above false.",
+    "kill_rule": "A closed, self-graded epistemic ceremony insulated from unchosen external slaps outperforms externally falsifiable engineering loops on unseen real-world tasks across repeated rounds."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "atlas-sealed-armed-statements-s13-s24-v1",
+  "seal_id": "SEALED_12_ARMED_STATEMENTS_S13_S24_20261205",
+  "created_utc": "2026-12-06T01:45:00Z",
+  "chained_seals_untouched": {
+    "seal1_batch_f13_f15_f17_f18": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+    "seal2_three_world_contingency": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+    "seal3_extreme_tails_0p1pct": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+    "seal4_forensic_rigging_shadows": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+    "seal5_cross_domain_statements_s01_s12": "61c00ceca5dfb8b2563a8184ed437517231b0108decc19ae18dd0edefe4c4ac8",
+    "seal6_45_pokie_hypotheses": "9a0963a26df91a7048de19eaba4d192c85de8299d5958b463e3f6ea84959be66",
+    "seal7_1bit_oracle_fuses_f19_f20": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b",
+    "seal8_6op_falsies_and_1bit_stack": "71bfc099eb439fe0c0dcf1c18937311acb13f53df69b5924e116bfe844e54d41",
+    "seal9_99_hostile_falsies_11op_master": "113e99006b23f78d307c506dc1873d0432170580eb29b599639996abc80999b2",
+    "zero_rot_centaur_v03_audit_zero-rot-audit": "404e56267c21346b419fd7a281050f30dc544f5acb8162d6cd2303f58ccdf7cc",
+    "blind_astro_vault_1343": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5",
+    "blind_memecoin_vault_1344": "ee3e0baeaac19fe36940726875671b34bf49c0e248177b08b1c1a39b94a2e8d9"
+  },
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "absence_of_alarm_is_not_proof_of_completeness": true,
+  "zero_peek_attestation": "Sealed strictly BEFORE [SEALED_BATCH_READY_6OF6] and BEFORE reading any result or data row of F13, F15, F17, F18, F19, F20, blind_astro_noise_vault_1343, or blind_memecoin_attn_vault_1344.",
+  "armed_statements": [
+    {
+      "id": "S_13_CONSTRAINT_INTERSECTION_SCULPTING",
+      "claim": "Intersecting independent sealed falsie exclusions (Theta_surviving = intersection_i B_i^c) across orthogonal operators (O1-O11) concentrates the surviving feasible region far tighter than single-axis testing, converging to a narrow corridor only when hard walls hold alpha ~ 0 and cuts span all active non-identifiable coordinates.",
+      "scope_wall": "Requires separating zero-error conservation/closed locks from noisy statistical falsies (combined via log-likelihoods or k-of-n rather than raw tall-AND hard walls).",
+      "kill_rule": "Intersecting >= 5 verified orthogonal falsie gates fails to narrow the surviving hypothesis set more than single-axis filtering, OR soft k-of-n combination collapses to the empty set on verified true ground-truth regimes."
+    },
+    {
+      "id": "S_14_CURL_ZOOP_LOOP_VS_GRADIENT_CONVERGENCE",
+      "claim": "Inside gradient/dissipative potential fields (-grad U) with reflecting boundaries, random exploration and misfires escape shallow false traps and concentrate in low-energy feasible basins; inside non-conservative curl fields (curl F != 0, such as Study 1333 attention skew or performative Goodhart loops), noisy trajectories sustain limit-cycle orbits ('zoop-loops') or chaotic wandering until interrupted by an external dissipative circuit-breaker.",
+      "scope_wall": "Applies to dynamical trajectories over continuous or discrete state spaces with non-zero rotational flow or adaptive feedback.",
+      "kill_rule": "Noisy autoregressive or multi-agent loops inside high-skew / performative feedback regimes self-terminate reliably into ground-truth basins without any external stagnation or cycle breaker."
+    },
+    {
+      "id": "S_15_FOUR_OUTCOMES_OF_POPPING_FALSIE_BOXES",
+      "claim": "Simultaneously popping a sealed falsie bundle produces strictly one of four structural geometries: (a) narrow surviving corridor, (b) Empty-Set Over-Collapse (from tall-AND false-reject blowup or buggy verifier), (c) Flat Equivalence Ridge (dim > 0 from ker(M) or Shpitser-Pearl non-identifiability), or (d) Multi-Basin / Limit-Cycle Split (from curl or rugged landscapes). Treating any non-empty intersection as unique ground truth violates certifies_zero_unknowns = false.",
+      "scope_wall": "Exhaustive classification of finite-dimensional and functional constraint intersections under noisy measurements.",
+      "kill_rule": "A general multi-gate falsification suite reliably produces unique true point-solutions without soft-vs-hard gate separation, ker(M) diagnostics, or multi-seed basin checks."
+    },
+    {
+      "id": "S_16_COMPOSABLE_1BIT_TRAY_STACK_COMPLETENESS",
+      "claim": "By Post's Functional Completeness Theorem, any finite Boolean evaluation predicate compiles into a stacked DAG of isolated 1-bit oracle trays (ROOM_STAY=1 / ROOM_POOF=0) wired through {AND, NOT} or {k-of-n, NOT} combiners exposing strictly 1 bit on the top lid, valid if and only if four locks hold: atomic 1-shot SQLite CAS leaf burn (Dwork 2015), alternating k-of-n/hammock layers (Moore-Shannon 1956), disjoint leaf substrates (O7), and oblivious unconditional evaluation (Lampson 1973).",
+      "scope_wall": "Software oracle rooms enforce anti-peeking discipline (threat_model='anti_peeking_discipline_not_host_enclave'); adversarial root threat models require OS/hardware isolation.",
+      "kill_rule": "A stacked 1-bit DAG leaks > 1 bit in Stage 1 via timing, burn order, or stdout under oblivious evaluation, OR fails exact Boolean composition on verified synthetic DAGs."
+    },
+    {
+      "id": "S_17_ELEVEN_ORTHOGONAL_FAILURE_BASIS",
+      "claim": "General human+AI ('Centaur') falsification requires at least the 11 orthogonal failure operators (O1-O11) established by the zero-rot audit (zero-rot-audit): finite-n null baselines (O1), isolation/reactivity (O2), selection/Type-M&S adaptive bias (O3), observability/identifiability (O4), heterogeneity/drift (O5), Pareto tradeoffs (O6), tail-dependence/copulas (O7), numerical ill-conditioning (O8), performative Goodhart drift (O9), verification/telemetry integrity (O10), and axiom-bounded physical/info/complexity walls (O11).",
+      "scope_wall": "Non-exhaustive empirical basis (certifies_zero_unknowns = false); operators may be split further if a provably orthogonal mechanism emerges.",
+      "kill_rule": "Two operators among O1-O11 reduce identically across all domains without losing a concrete failure class, OR a verified Centaur failure mode violates zero of O1-O11."
+    },
+    {
+      "id": "S_18_SOLVER_INJECTED_CURVATURE_TEST",
+      "claim": "Whenever a curved manifold is discretized (HEALPix 12 base faces, RMSNorm hypersphere binning) or partially masked/baseline-subtracted (CMB mode-coupling matrix M_ll', NVML warm-idle subtraction, OPS_CENSORED slicing), rotating the mesh/bins and pushing a known flat/linear synthetic curve through the exact mask+subtractor+solver separates physical curvature from discretization aliasing and ill-conditioned mode-coupling fake knees.",
+      "scope_wall": "Tests solver-induced linear/nonlinear distortion; does not verify external physical ground truth beyond the injected null.",
+      "kill_rule": "Flat synthetic injections produce zero bias across masked/drifting inverse solvers, OR coordinate-grid rotation leaves mesh-aliasing features invariant."
+    },
+    {
+      "id": "S_19_LOW_L_MACRO_CURVE_LEVERAGE_LAW",
+      "claim": "Fitting nonlinear macro-curves (scaling laws, architectural phase boundaries, low-l CMB spectra) on N <= 7 macro realizations hits irreducible single-realization variance (mirroring cosmic variance sqrt(2/(2l+1)) = 63% at l=2); only pre-sealed out-of-range leverage points (F17 unseen model families, F18 fresh blind split) or pre-sealed derivative breaks separate competing functional forms.",
+      "scope_wall": "Applies whenever macro sample size N is comparable to or smaller than the effective degrees of freedom of candidate curve families.",
+      "kill_rule": "Post-hoc nonlinear fits on <= 7 macro points accurately predict unseen out-of-family architectures (F17) within 1 sigma without leverage-point calibration or pre-registration."
+    },
+    {
+      "id": "S_20_ZERO_EVENT_POISSON_HORIZON_LAW",
+      "claim": "Observing zero failures or zero decays across N trials (Super-Kamiokande > 2.4e34 yr proton decay, LEP < 1e-18 m electron scattering, 0/48 -> 7.4% closed-rule lock) proves strictly a finite Poisson / Clopper-Pearson confidence bound on the probed channel, never infinite stability, zero radius, zero unknowns, or safety on unprobed channels inside ker(M).",
+      "scope_wall": "Applies identically to physical rare-event searches and deterministic/stochastic safety verification.",
+      "kill_rule": "Zero observed events on a single tested channel mathematically proves zero rate on unmeasured channels or past trial budget N."
+    },
+    {
+      "id": "S_21_SOLVENT_PHASE_WINDOW_AND_BAND_SPLIT",
+      "claim": "Active biological metabolism stays confined inside a liquid solvent phase window (+122 C at 20 MPa down to -15/-25 C hypersaline brine veins), switching to zero-compute suspended storage outside it (wood frog extracellular freeze, tardigrade glass tun); similarly, mid-IR thermal signaling (h*nu ~ k_B*T, micrometer liquid-water opacity) splits physically from high-SNR quantum-opsin UV/polarization channels (h*nu >> k_B*T).",
+      "scope_wall": "Applies to carbon-water terrestrial biology and thermal-background photon/bolometer detectors.",
+      "kill_rule": "Active cellular replication is verified in molten lava (> 700 C) or solid liquid-free ice (< -40 C), OR a room-temperature biological retina achieves high-resolution 10 um mid-IR photochemical opsin imaging."
+    },
+    {
+      "id": "S_22_DECENTRALIZED_LOCAL_LATCH_VS_GLOBAL_CORTEX",
+      "claim": "Fast hard safety latches (700 ns chemo-mechanical AND nematocysts), cheap sensor-layer low-pass filtering (Tripedalia deliberate optical blur), modular local actuation (Clytia nerve-net wedges, Nanomia lever-arm zooids), and short-horizon local reflex adaptation (Tripedalia 7.5-min rhopalia, Aurelia mechanical symmetrization) execute without central cortex compute, whereas multi-hop global planning, cross-episode archives, and coordinated deception defense require global state.",
+      "scope_wall": "Hardware/local latches remain blind to fine threats filtered out at intake and to global contradictions across opposite peripheral nodes.",
+      "kill_rule": "A stateless local peripheral reflex net solves multi-hop cross-episode dependency tasks, OR routing closed hard safety latches through a slow central LLM beats local deterministic checks on both latency and escape rate."
+    },
+    {
+      "id": "S_23_EXECUTABLE_MUTATION_CANARY_NECESSITY",
+      "claim": "Prose checklists and truthful-only unit tests systematically miss silent verifier bypasses (verified directly by 11 live silent-pass bugs reproduced in centaur-toolkit v0.2.0 and Study 1338b's 0.0% mutant catch); keeping verification harnesses honest requires executable lie/NaN/heavy-tail/timezone mutation canaries (DeMillo 1978) and fail-closed non-zero CLI exit codes.",
+      "scope_wall": "Mutation testing proves sensitivity strictly to tested mutant classes, never to unmodeled bug families.",
+      "kill_rule": "A truthful-only test suite without adversarial lie/NaN/heavy-tail mutations automatically catches >= 90% of planted silent-pass verifier bugs."
+    },
+    {
+      "id": "S_24_LIVE_SUBSTRATE_CREDIBILITY_LAW",
+      "claim": "When demonstrating AI safety and memory locks to skeptical human reviewers (Study 1342 v1 vs v2), authentic live recordings of real model token streams, real database lookup timings, and real failing/passing subprocess tracebacks establish credibility, whereas PIL-rendered synthetic chat/code slideware triggers immediate performative disbelief regardless of underlying benchmark accuracy.",
+      "scope_wall": "Governs human-facing empirical proof artifacts; does not replace machine-checked cryptographic/statistical audits.",
+      "kill_rule": "Controlled reviewer audits rate synthetic PIL slide mockups as more credible and less scam-like than authentic live browser/terminal recordings with real subprocess tracebacks."
+    }
+  ]
+}

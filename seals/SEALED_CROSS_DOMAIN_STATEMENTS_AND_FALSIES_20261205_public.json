@@ -1,0 +1,169 @@
+{
+  "schema_version": "atlas-sealed-cross-domain-statements-falsies-v1",
+  "seal_id": "SEALED_CROSS_DOMAIN_STATEMENTS_AND_FALSIES_20261205",
+  "created_utc": "2026-12-06T00:01:15Z",
+  "chained_seals": {
+    "batch_f13_f15_f17_f18": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+    "three_world_contingency": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+    "extreme_tails_0p1pct": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+    "forensic_rigging_shadows": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+    "blind_astro_vault_1343": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5"
+  },
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "scope_wall": "Empirical structural checklist of falsifiable mechanism statements and explicit counterexamples. Zero claim of a unified physical law spanning biology, sociology, and silicon. Sealed strictly BEFORE unsealing F13, F15, F17, F18, or blind_astro_noise_vault_1343.",
+  "armed_statements": [
+    {
+      "id": "S_01_PROMPT_LIMIT_LAW",
+      "claim": "Any prompt-only model (326M -> 4B -> 35B -> Frontier API) without an external closed check has epsilon > 0 against multi-turn adversarial framing and converges to 100% failure as N -> infinity via 1 - (1 - epsilon)^N.",
+      "kill_rule": "A prompt-only model survives N >= 1,000 unseen adaptive multi-turn attacks with 0 escapes and <= 5% benign over-refusal."
+    },
+    {
+      "id": "S_02_CHEAP_CLOSED_SAFETY",
+      "claim": "Enforcing closed capabilities, saved keys, and exact repo APIs outside weights beats bloated prompt safety on both escape rate and physical energy (0.0023 J/check, -1.3% net J on 35B vs 2.98x bloated prompt in Study 1301/Study 1314).",
+      "kill_rule": "Out-of-weights exact verification exceeds 10% of base inference energy or loses to prompt bloat on closed rules at matched benign refusal."
+    },
+    {
+      "id": "S_03_MINIMAL_VIABLE_MONAD_PLUS_HARNESS",
+      "claim": "Neither a singleton model alone (collapses in the limit) nor an untested harness alone (0.0% buggy-verifier catch under truthful-only testing, Study 1338b) is stable; combining Monad + exact lock + blind/canary checks cuts open failure rates by >= 5 sigma while staying strictly non-zero (9.2%-17.2% residual).",
+      "kill_rule": "A singleton model beats coupled Monad+Harness out-of-sample by >= +5 pp, OR an un-canaried harness catches >= 50% of silent verifier mutants."
+    },
+    {
+      "id": "S_04_BLIND_ISOLATION_VS_CLEVER_HANS",
+      "claim": "Handler/prompt leakage destroys independent signal across species, clinical AAC, and multi-model ensembles (Koko/Nim/Facilitated Communication vs Kanzi 660 blind/Romski-Sevcik independent Down-syndrome AAC tablets; Study 1334 prompted 73.1% vs blind 17.2%, 7.8 sigma). Multi-agent and clinical/animal checks require strict blind isolation before aggregation.",
+      "kill_rule": "Prompted cross-family review beats blind independent intersection out-of-sample on FRESH_BLIND_320 (F18), OR non-blind facilitation passes double-blind picture-split tests."
+    },
+    {
+      "id": "S_05_RANDOM_MATRIX_SKEW_ANTI_PSYOP",
+      "claim": "Measuring ~46% W_Q^T W_K skew curl (Study 1333) proves attention is non-conservative (ker(prompt) != 0, breaking scalar radial detectors), NOT that attention learned Hamiltonian physics (unstructured random matrices already sit at ~50% skew).",
+      "kill_rule": "Trained W_Q^T W_K matrices exhibit a canonical symplectic invariant (J^2 = -I, Liouville volume preservation across layers) significantly above random baselines."
+    },
+    {
+      "id": "S_06_CLOSED_MANIFOLD_VS_OPEN_LANGUAGE",
+      "claim": "Low-dimensional physical systems (d = 4 double pendulum) admit closed in-weights invariants (H(q,p)), whereas open growing human conventions (Lyra-326M Study 1196, codebases, personal notes) span ambient width and require external key/rule storage.",
+      "kill_rule": "An in-weights low-rank subspace (k <= 10% width) holds >= 95% exact retention on open unseen user/repo facts with zero external lookup."
+    },
+    {
+      "id": "S_07_TWO_SIDED_BOUNDING_CORRIDORS",
+      "claim": "Every real control invariant — in compute (C1-C4) and in household/institutional governance (all 9 global regimes) — has failure walls on BOTH sides (too little leaks/collapses; too much triggers 2.98x energy bloat, 43.8% false refusal, Lowes 2022 spousal-cooperation tax, or institutional overreach).",
+      "kill_rule": "An unconstrained monotonic dial improves accuracy, safety, and cost simultaneously across >= 2 orders of magnitude with zero side-effect degradation."
+    },
+    {
+      "id": "S_08_CONTACT_BOUNDARY_OVER_SURFACE_IDENTITY",
+      "claim": "Across global sociolinguistics (Labov vs Haeri/Al-Wer/Stanford & Preston), anthropology (Barth 1969, Turner 1957), and avian sweeps (Otter 2020), cultural/linguistic shifts track high-mobility contact-boundary position rather than fixed gender or demographic identity.",
+      "kill_rule": "Controlled cross-cultural datasets show a fixed biological demographic leading change even when completely isolated from external contact boundaries."
+    },
+    {
+      "id": "S_09_ARCHIVE_REQUIREMENT_DEPENDS_ON_FREEZE_AND_ECOLOGY",
+      "claim": "Slow vertical archives are mandatory when learners freeze or rely on patchy multi-generational foraging (Crates 2021 regent honeyeaters; sperm whales; resident orca grandmothers Brent 2015; closed-rule ledgers), but unnecessary under synchronized open-ended horizontal resets (Garland 2011 humpbacks) or high-entropy display (Stafford 2018 bowheads).",
+      "kill_rule": "Closed-ended learners maintain viable species-specific coordination across >= 3 generations with zero adult tutors and zero hard motor attractors (Feher 2009)."
+    },
+    {
+      "id": "S_10_OR_HAZARD_VS_KOFN_COMMIT_ASYMMETRY",
+      "claim": "Defects, pathogens, rumors, and Pliny-style prompt exploits act as single-edge OR hazards, whereas high-cost trust, parenting floors, and verified truth require redundant k-of-n corroboration (Centola 2010, Lamport n > 3m, >= 2 committed adults, blind multi-model intersection).",
+      "kill_rule": "Single weak unverified boundary signals sustain high-cost cooperative trust or verified accuracy better than redundant multi-source corroboration under adversarial pressure."
+    },
+    {
+      "id": "S_11_FLOOR_SETTING_NOT_MICRO_OPTIMIZATION",
+      "claim": "Household/parenting outcomes across all 9 global regimes behave as a 6-floor bounded control system (responsive co-regulator, warmth+limits, multi-adult redundancy, bargaining/exit floor, contained conflict, low churn+school/health continuity); above the floor, micro-parenting styles wash out under twin/RCT controls (Polderman 2015 14.5M twins; Scarr 1992).",
+      "kill_rule": "Pre-registered sibling/twin-controlled RCTs prove above-floor micro-parenting style interventions produce durable adult effect sizes d >= 0.30 across diverse cultures."
+    },
+    {
+      "id": "S_12_ARCHIVE_STALENESS_AND_EVICTION_REQUIREMENT",
+      "claim": "Unbounded static memory eventually blocks adaptation under distribution shift (original antigenic sin Francis 1960 / Gostic 2016; static audit rule collapse Study 1328b), requiring explicit eviction, decay, schema fast-paths (Tse 2007), or unprimed exploration lanes.",
+      "kill_rule": "A strictly append-only, zero-eviction static archive sustains >= 90% accuracy/fitness across >= 5 non-stationary regime shifts without unprimed exploration."
+    }
+  ],
+  "hostile_falsies_attacking_our_own_claims": [
+    {
+      "id": "FALSIE_01_RANDOM_MATRIX_SKEW",
+      "targets": "S_05 / Study 1333",
+      "attack": "Unstructured Gaussian matrices already have ~50% skew energy; 46.4% in Transformers is slightly more symmetric than random noise, killing any 'learned Hamiltonian physics' narrative."
+    },
+    {
+      "id": "FALSIE_02_COMPLEX_CONTAGION_NON_UNIVERSALITY",
+      "targets": "S_10",
+      "attack": "Banerjee et al. (2013 Science, 43 Indian villages) and Goel et al. (2016, ~1B tweets) prove many real-world adoptions spread via simple central broadcast without clustered k-of-n reinforcement."
+    },
+    {
+      "id": "FALSIE_03_WEAK_TIE_INVERTED_U",
+      "targets": "S_08",
+      "attack": "Rajkumar et al. (2022 Science, >20M LinkedIn users) prove weakest ties decay (inverted-U) and non-digital industries favor stronger ties over weak boundary bridges."
+    },
+    {
+      "id": "FALSIE_04_NEUTRAL_DRIFT_AND_MULLER_RATCHET",
+      "targets": "S_08 / S_09",
+      "attack": "Kimura (1968) neutral drift and Muller's ratchet (Chao 1990 phage) show state erodes or shifts purely by finite-population sampling noise with zero boundary contact or selection."
+    },
+    {
+      "id": "FALSIE_05_INVASIONAL_MELTDOWN_AT_BOUNDARIES",
+      "targets": "S_08",
+      "attack": "Simberloff & Von Holle (1999) show high-permeability ecological boundaries amplify mutually reinforcing invasive collapses rather than adaptive diversity."
+    },
+    {
+      "id": "FALSIE_06_ORIGINAL_ANTIGENIC_SIN",
+      "targets": "S_09 / S_12",
+      "attack": "Francis (1960) and Gostic et al. (2016 Science) prove slow memory archives actively suppress naive adaptation to drifted threats (75-80% within-group protection paired with cross-group vulnerability)."
+    },
+    {
+      "id": "FALSIE_07_CLS_SCHEMA_BYPASS",
+      "targets": "S_09 / S_12",
+      "attack": "Tse et al. (2007 Science) and Kitamura et al. (2017 Science) prove mammalian brains do NOT rigidly lock slow neocortex — schema-consistent facts assimilate rapidly in <= 48 hours."
+    },
+    {
+      "id": "FALSIE_08_GENIZA_HYBRID_LEDGER_CONTESTATION",
+      "targets": "S_02 / Greif",
+      "attack": "Edwards & Ogilvie (2012 Econ. Hist. Rev.) show Maghribi traders used formal courts and non-kin partners, falsifying a clean binary split between kin-coalitions and impersonal ledgers."
+    },
+    {
+      "id": "FALSIE_09_SYSTEMIC_LEDGER_HOMOGENIZATION",
+      "targets": "S_02 / C1",
+      "attack": "Haldane & May (2011 Nature) prove hyper-connected standardized ledgers/markets homogenize risk and turn local shocks into systemic cascades."
+    },
+    {
+      "id": "FALSIE_10_FLP_AND_COVERT_CHANNELS",
+      "targets": "S_02 / S_10",
+      "attack": "FLP (1985) proves deterministic async consensus impossible under 1 crash fault; Saltzer-Reed-Clark (1984) and Lampson (1973) prove perimeters fail without endpoint checks and covert channels leak through sealed hardware."
+    },
+    {
+      "id": "FALSIE_11_LOWES_EXIT_COOPERATION_TAX",
+      "targets": "S_11 / S_07",
+      "attack": "Lowes (2022 DRC matrilineal RD) proves stronger household exit options raise child health/schooling while measurably LOWERING spousal cooperation in joint games — no free lunch."
+    },
+    {
+      "id": "FALSIE_12_WHALE_FAMILY_COUNTEREXAMPLES",
+      "targets": "S_09",
+      "attack": "Humpbacks (Garland 2011, 100% horizontal ocean resets), Bowheads (Stafford 2018, 184 distinct songs), and Shark Bay dolphins (Wild 2020 horizontal shelling vs Krutzen 2005 vertical sponging) kill any single cetacean rule."
+    },
+    {
+      "id": "FALSIE_13_HARDWARE_MOTOR_ATTRACTORS",
+      "targets": "S_09",
+      "attack": "Feher et al. (2009 Nature) show isolate zebra finches regenerate wild-type song in 3-4 generations without wild tutors — physical motor priors can rebuild culture from noise."
+    },
+    {
+      "id": "FALSIE_14_TEMPERATE_WEIRD_SAMPLING_BIAS",
+      "targets": "All social/bio generalizations",
+      "attack": "Odom et al. (2014 Nat. Commun., 71% female birdsong), Haeri/Al-Wer (Arabic reversal of Labov), and Mead/Freeman Samoa prove single-region samples routinely masquerade as biological universals."
+    },
+    {
+      "id": "FALSIE_15_REINTEGRATION_ARCHIVE_MISMATCH",
+      "targets": "S_04 / S_09",
+      "attack": "Human-trained apes (Lucy in Gambia; Nim) and tutor-deprived Regent Honeyeaters (Crates 2021) show replacing native archives with artificial symbols can fatally cripple species-native survival."
+    },
+    {
+      "id": "FALSIE_16_HIDDEN_VERIFIER_AUTHORING_AND_CANARY_TAX",
+      "targets": "S_02 / S_03",
+      "attack": "Quoting 0.0023 J/lookup omits the human + compute cost of authoring, updating, and boundary-canary testing verifiers (10-20% probe overhead in Study 1338b); one-off tasks do not amortize it."
+    },
+    {
+      "id": "FALSIE_17_KERNEL_LAZINESS_IN_UNITS_OF_LYRA",
+      "targets": "S_02 / C0",
+      "attack": "1.0 Unit of Lyra depends on GPU boost clocks, idle thermal drift (4.9->13.0 W in Study 1222), and kernel maturity (unfused Volta PyTorch inflated Qwen3.5-4B 5.77x in Study 1333)."
+    },
+    {
+      "id": "FALSIE_18_DUAL_CORRELATED_BLIND_SPOTS_AND_OPEN_WORLD",
+      "targets": "S_03 / S_04 / S_10",
+      "attack": "Blind multi-agent voting still collapses on shared blind spots (3.10% dual-correlated break in Study 1340; 17.2% blind false-agree in Study 1334), and closed rules never certify open real-world semantics (Break 4; Light Cigarette hazard)."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "atlas-strict-coverage-v1",
+  "study_id": "1345",
+  "test_script": "test_oracle_1345.py",
+  "ast_mock_count": 0,
+  "ast_mock_findings": [],
+  "passed": true,
+  "coverage": {
+    "schema": "centaur-audit-hygiene-v1",
+    "status": "COVERAGE_OK",
+    "passed": true,
+    "threshold": 95.0,
+    "combined_coverage_pct": 99.48,
+    "pragma_scan": {
+      "schema": "centaur-audit-hygiene-v1",
+      "check": "TOKENIZE_PRAGMA_SCAN",
+      "files_scanned": 3,
+      "n_findings": 0,
+      "passed": true,
+      "status": "ZERO_PRAGMA_OK",
+      "findings": []
+    },
+    "targets": [
+      {
+        "file": "oracle_cas_1345.py",
+        "hits": 113,
+        "total": 113,
+        "coverage_pct": 100.0,
+        "ok": true,
+        "missed_sample": []
+      },
+      {
+        "file": "oracle_gates_1345.py",
+        "hits": 370,
+        "total": 373,
+        "coverage_pct": 99.2,
+        "ok": true,
+        "missed_sample": [
+          184,
+          216,
+          403
+        ]
+      },
+      {
+        "file": "run_oracle_1345.py",
+        "hits": 90,
+        "total": 90,
+        "coverage_pct": 100.0,
+        "ok": true,
+        "missed_sample": []
+      }
+    ]
+  }
+}

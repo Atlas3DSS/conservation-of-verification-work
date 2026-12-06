@@ -1,0 +1,35 @@
+{
+  "schema_version": "atlas-sealed-f00-reality-slap-v1",
+  "seal_id": "SEALED_11_F00_REALITY_SLAP_META_FALSIE_20261205",
+  "created_utc": "2026-12-06T01:49:00Z",
+  "chained_seals_untouched": {
+    "seal01_batch_f13_f15_f17_f18": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+    "seal02_three_world_contingency": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+    "seal03_extreme_tails_0p1pct": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+    "seal04_forensic_rigging_shadows": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+    "seal05_cross_domain_statements_s01_s12": "61c00ceca5dfb8b2563a8184ed437517231b0108decc19ae18dd0edefe4c4ac8",
+    "seal06_45_pokie_hypotheses": "9a0963a26df91a7048de19eaba4d192c85de8299d5958b463e3f6ea84959be66",
+    "seal07_1bit_oracle_fuses_f19_f20": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b",
+    "seal08_6op_falsies_and_1bit_stack": "71bfc099eb439fe0c0dcf1c18937311acb13f53df69b5924e116bfe844e54d41",
+    "seal09_99_hostile_falsies_11op_master": "113e99006b23f78d307c506dc1873d0432170580eb29b599639996abc80999b2",
+    "seal10_12_armed_statements_s13_s24": "70e0fc2f65695851cfa62ff27d35285c2015da3cdf7000ca2aadc435a0e3c194",
+    "zero_rot_centaur_v03_audit_zero-rot-audit": "404e56267c21346b419fd7a281050f30dc544f5acb8162d6cd2303f58ccdf7cc",
+    "blind_astro_vault_1343": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5",
+    "blind_memecoin_vault_1344": "ee3e0baeaac19fe36940726875671b34bf49c0e248177b08b1c1a39b94a2e8d9"
+  },
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "capstone_rule": "FINAL PRE-UNSEAL CAPSTONE SEAL (#11). Zero additional seals before [SEALED_BATCH_READY_6OF6] — stop sealing and let external reality hit.",
+  "falsie_of_all_falsies": {
+    "id": "F00_REALITY_SLAP_META_FALSIE",
+    "name": "Unfalsifiable Falsification / Self-Graded Rigour Mirage",
+    "mechanism": "Turning epistemic ceremony itself (10 SHA-256 seals, 99 falsies, 24 statements, clean internal audits) into a Heads-I-Win (hypothesis passes) / Tails-My-Method-Wins (look how honest my collapse was!) shield that insulates the agent from external reality.",
+    "live_empirical_proof_from_today": "Study 1342 v1 passed 23/23 SHA256SUMS, independent audit PASS (audit-receipt-redacted), Whisper, LUFS, and Deslop — and was instantly killed in 5 seconds by one real human eye test ('looks fake, scam ad, ignore').",
+    "the_one_single_question": "What real-world bet, build, or belief did an unchosen external reality just force us to KILL — and what did it actually cost us to be wrong?"
+  },
+  "binding_rules_on_unseal": [
+    "NO_NARRATED_VICTORY: Any collapsed fuse (F13, F15, F17, F18, F19, F20) is recorded as a genuine loss of that engineering bet and its compute cost, NEVER spun as a 'meta-win for our falsification philosophy'.",
+    "NO_SELF_GRADED_COMPLETION: Passing all 99 internal falsies (F01-F99) across O1-O11 never upgrades certifies_zero_unknowns above false; unmodeled O12+ slaps remain live outside our sandbox.",
+    "MANDATORY_ACTION_CHANGE: Every unchosen reality slap (failed fuse, rejected human demo, broken toolkit test, external reviewer refutation) must map directly to a concrete killed branch, fixed code line, or abandoned claim."
+  ]
+}

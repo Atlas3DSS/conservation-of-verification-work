@@ -1,0 +1,170 @@
+{
+  "schema_version": "atlas-1bit-oracle-stage2-burned-autopsy-v1",
+  "study_id": "1345",
+  "seal_id": "SEALED_1BIT_ORACLE_FUSES_F19_F20_20261205",
+  "seal_sha256": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b",
+  "executed_utc": "2026-12-06T01:14:26Z",
+  "stage2_access_policy": "LOCKED_CHMOD_444_DO_NOT_DISCLOSE_BEFORE_STAGE1_SCORING",
+  "certifies_zero_unknowns": false,
+  "upstream_integrity": {
+    "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM": {
+      "vault_name": "blind_memecoin_attn_vault_1344",
+      "manifest_sha256": "ee3e0baeaac19fe36940726875671b34bf49c0e248177b08b1c1a39b94a2e8d9",
+      "manifest_sha256_verified": true,
+      "all_files_sha256_ok": true,
+      "verified_files_count": 8
+    },
+    "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM": {
+      "vault_name": "blind_astro_noise_vault_1343",
+      "manifest_sha256": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5",
+      "manifest_sha256_verified": true,
+      "all_files_sha256_ok": true,
+      "verified_files_count": 62
+    }
+  },
+  "synthetic_canaries": {
+    "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM": {
+      "fuse_id": "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM",
+      "not_pass_synthetic_lie": true,
+      "pass_synthetic_truth": true,
+      "schema_parse_ok": true,
+      "all_3_passed": true
+    },
+    "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM": {
+      "fuse_id": "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM",
+      "not_pass_synthetic_lie": true,
+      "pass_synthetic_truth": true,
+      "schema_parse_ok": true,
+      "all_3_passed": true
+    }
+  },
+  "sqlite_burn_tickets": [
+    {
+      "fuse_id": "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM",
+      "vault_manifest_sha256": "ee3e0baeaac19fe36940726875671b34bf49c0e248177b08b1c1a39b94a2e8d9",
+      "state": "BURNED_FOREVER",
+      "armed_utc": "2026-12-06T01:14:26Z",
+      "burned_utc": "2026-12-06T01:14:26Z",
+      "run_nonce": "bddafa11f4d74d06b7b89b36774ff06c",
+      "outcome_token": "ROOM_STAY"
+    },
+    {
+      "fuse_id": "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM",
+      "vault_manifest_sha256": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5",
+      "state": "BURNED_FOREVER",
+      "armed_utc": "2026-12-06T01:14:26Z",
+      "burned_utc": "2026-12-06T01:14:26Z",
+      "run_nonce": "1e3f3bd6ba6242c9be13419d16efec68",
+      "outcome_token": "ROOM_STAY"
+    }
+  ],
+  "sqlite_burn_ledger_sha256": "471ee14a526cd9a2e41c408ae61775e92745faf5e3c9a824de5537f180f290cf",
+  "autopsy": {
+    "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM": {
+      "fuse_id": "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM",
+      "verdict_1bit": "ROOM_STAY",
+      "all_subgates_executed_unconditionally": true,
+      "sub_gates": {
+        "G1_ATTN_CLIFF": {
+          "gate": "G1_ATTN_CLIFF",
+          "passed": true,
+          "n_unique_create_mints": 18223,
+          "n_unique_grad_mints": 496,
+          "n_intersection_mints": 429,
+          "graduation_rate": 0.023541678099105526,
+          "threshold_max_rate": 0.05,
+          "threshold_min_creates": 100
+        },
+        "G2_SYBIL_REPEAT_CREATOR": {
+          "gate": "G2_SYBIL_REPEAT_CREATOR",
+          "passed": false,
+          "n_jsonl_valid_rows": 46139,
+          "n_unique_creators": 1,
+          "n_joined_labeled_mints": 41470,
+          "n_serial_mints_ge3": 41470,
+          "n_serial_adverse": 39592,
+          "rate_serial_adverse": 0.9547142512659754,
+          "n_single_mints_eq1": 0,
+          "n_single_adverse": 0,
+          "rate_single_adverse": NaN,
+          "delta_pp_serial_minus_single": NaN,
+          "fisher_two_sided_p": 1.0,
+          "chi2_two_sided_p": 1.0,
+          "threshold_min_delta_pp": 5.0,
+          "threshold_max_p": 0.01
+        },
+        "G3_POSTGRAD_HALF_LIFE": {
+          "gate": "G3_POSTGRAD_HALF_LIFE",
+          "passed": true,
+          "n_price_change_24h": 4637,
+          "median_price_change_24h_pct": -86.68,
+          "n_still_liquid_48h": 5669,
+          "frac_still_liquid_48h": 0.0010583877227024166,
+          "n_rug_detected": 5669,
+          "frac_rug_detected": 0.031928029634856234,
+          "cond_median_negative": true,
+          "cond_liquid48_lt_50pct": true,
+          "cond_rug_ge_30pct": false
+        }
+      }
+    },
+    "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM": {
+      "fuse_id": "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM",
+      "verdict_1bit": "ROOM_STAY",
+      "all_subgates_executed_unconditionally": true,
+      "sub_gates": {
+        "A1_HEAVY_TAIL_NON_GAUSSIAN": {
+          "gate": "A1_HEAVY_TAIL_NON_GAUSSIAN",
+          "passed": true,
+          "n_res_files": 47,
+          "n_pooled_residuals": 12598,
+          "excess_kurtosis": 78.35256272743989,
+          "total_kurtosis": 81.35256272743989,
+          "frac_abs_r_gt_3": 0.1802667090014288,
+          "threshold_min_excess_kurtosis": 1.5,
+          "threshold_min_frac_gt3": 0.02
+        },
+        "A2_CROSS_SURVEY_SYSTEMATIC": {
+          "gate": "A2_CROSS_SURVEY_SYSTEMATIC",
+          "passed": false,
+          "n_filtered_sn": 1580,
+          "poly_degree": 3,
+          "n_eligible_surveys_ge20": 13,
+          "eligible_survey_ids": [
+            "1",
+            "10",
+            "15",
+            "150",
+            "4",
+            "5",
+            "50",
+            "51",
+            "56",
+            "57",
+            "63",
+            "64",
+            "65"
+          ],
+          "kruskal_wallis_stat": 15.044298415113733,
+          "kruskal_wallis_p": 0.23902282885312964,
+          "spearman_z_vs_err_rho": -0.027911398694223724,
+          "spearman_z_vs_err_p": 0.2675190111272498,
+          "threshold_max_kw_p": 0.001,
+          "threshold_min_spearman_rho": 0.2,
+          "threshold_max_spearman_p": 0.001
+        },
+        "A3_WHITENING_RED_NOISE_DROP": {
+          "gate": "A3_WHITENING_RED_NOISE_DROP",
+          "passed": true,
+          "n_paired_pulsars": 13,
+          "median_rel_rms_reduction": 0.829501864221699,
+          "median_rel_rms_reduction_pct": 82.9501864221699,
+          "wilcoxon_stat": 0.0,
+          "wilcoxon_two_sided_p": 0.000244140625,
+          "threshold_min_rel_reduction": 0.1,
+          "threshold_max_p": 0.01
+        }
+      }
+    }
+  }
+}

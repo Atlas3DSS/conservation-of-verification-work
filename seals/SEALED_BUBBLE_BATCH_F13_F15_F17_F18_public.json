@@ -1,0 +1,130 @@
+{
+  "schema_version": "atlas-sealed-bubble-batch-v1",
+  "batch_id": "SEALED_BUBBLE_F13_F15_F17_F18_20261205",
+  "created_utc": "2026-12-05T23:04:30Z",
+  "owner_go_verbatim": "kk make sure not psyop self is rule one go go :D",
+  "rule_one": "ZERO_SELF_PSYOP: zero sequential peeking, zero sub-metric shopping, zero goalpost movement, zero in-sample reuse for primary verdicts, zero weight hoarding.",
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "unseal_barrier": {
+    "controller": "unseal-coordinator",
+    "required_fuses": [
+      "F13_1336_LOCALMAXXING_MTP_PLE",
+      "F15_1339_LOOP4HC_SELECTIVE_HP1",
+      "F17_1341_LYRA_TWIN_CANDLE_ZERO_POINT",
+      "F18_1334B_BLIND_DIAD_FRESH_EVAL"
+    ],
+    "rule": "unseal-coordinator MUST hold ALL verdicts, metrics, and hints 100% SILENT from lead-researcher until ALL 4 fuses hold independent read-only audit receipts (att-*, builder != auditor). Escalate [OWNER_GATE] ONLY on unrecoverable infra failure (with zero result leakage). Once all 4 receipts exist, emit ONE [SEALED_BATCH_READY] message listing the 4 audit paths and receipt IDs for simultaneous unseal and pre-locked surprisal scoring."
+  },
+  "surprise_scoring_protocol": {
+    "anti_look_elsewhere_rule": "Primary surprise is computed STRICTLY on the 4 pre-locked primary binary/categorical outcomes below using Shannon surprisal S_i = -log2(p_prior(observed_i)) and Brier score (y_i - p_prior_up_i)^2. Secondary sub-metrics may be reported diagnostically ONLY AFTER primary surprisal is scored and MUST NEVER replace the primary surprise rank.",
+    "independence_groups": {
+      "group_A_qwen4_35b_c3_c4": [
+        "F13_1336_LOCALMAXXING_MTP_PLE",
+        "F15_1339_LOOP4HC_SELECTIVE_HP1"
+      ],
+      "group_B_circuit0_small_clean": [
+        "F17_1341_LYRA_TWIN_CANDLE_ZERO_POINT"
+      ],
+      "group_C_circuit2_blind_diad": [
+        "F18_1334B_BLIND_DIAD_FRESH_EVAL"
+      ]
+    },
+    "note": "Group A shares Qwen4-35B-A3B weights; cross-group surprises (A vs B vs C) carry strictly independent weight."
+  },
+  "fuses": [
+    {
+      "fuse_id": "F13_1336_LOCALMAXXING_MTP_PLE",
+      "track": "Study 1336",
+      "circuit": "C3/C4",
+      "host_pool": "v100_host",
+      "status_at_lock": "IN_FLIGHT_UNSEEN",
+      "builder": "builder-c3",
+      "primary_priors": {
+        "UP": 0.65,
+        "NOT_UP_HOLD_OR_COLLAPSE": 0.35
+      },
+      "max_surprise_outcome": "NOT_UP_HOLD_OR_COLLAPSE (Atlas MTP=ON + lazy PLE loses to Unsloth or adds >5% overhead)",
+      "max_surprisal_bits": 1.5146
+    },
+    {
+      "fuse_id": "F15_1339_LOOP4HC_SELECTIVE_HP1",
+      "track": "Study 1339",
+      "circuit": "C3/C4",
+      "host_pool": "v100_host",
+      "status_at_lock": "IN_FLIGHT_UNSEEN",
+      "builder": "builder-c4",
+      "primary_priors": {
+        "UP": 0.55,
+        "NOT_UP_HOLD_OR_COLLAPSE": 0.45
+      },
+      "max_surprise_outcome": "NOT_UP_HOLD_OR_COLLAPSE (Uniform Loop4-HC cuts NVML J via >44.4% token drop OR H(p1) selective fails to rescue code/IFEval)",
+      "max_surprisal_bits": 1.1520
+    },
+    {
+      "fuse_id": "F17_1341_LYRA_TWIN_CANDLE_ZERO_POINT",
+      "track": "Study 1341",
+      "circuit": "C0 (Lyra Zero-Point Calibration Replication)",
+      "host_pool": "rtx4090_host",
+      "target_dir": "results/lyra_twin_candle_1341/",
+      "status_at_lock": "PRE_LAUNCH_SEALED",
+      "builder": "builder-c0",
+      "auditor": "auditor-2",
+      "specimens": [
+        "luka0x12/Lyra-326M-Instruct (reference candle on same RTX 4090, FP32-upcast RMSNorm hook, zero weight mutation)",
+        "HuggingFaceTB/SmolLM2-360M (independent RMSNorm+SwiGLU+GQA clean pretrained twin, FineWeb-Edu, ephemeral 0 B retained)",
+        "EleutherAI/pythia-410m-deduped (independent LayerNorm+GELU parallel-residual clean pretrained twin, The Pile, ephemeral 0 B retained)"
+      ],
+      "anti_psyop_rules": [
+        "CONJUNCTIVE AND FOR UP: BOTH SmolLM2-360M AND pythia-410m-deduped must pass ALL 4 zero-point gates; zero cherry-picking one lucky twin.",
+        "DISJUNCTIVE OR FOR COLLAPSE_FLAT: EITHER twin failing any collapse boundary collapses F17 flat.",
+        "Exact same RTX 4090, exact same 32-prompt Study 1333 corpus (fingerprint 725bb3323bb490da9e29dd454d3d31ba5a8e90af218bc693d1d039e39664a42d), real >=15 Hz pynvml metering, pre==post weight SHA-256, toggle-OFF 0-diff parity, 0 B ephemeral weights left on exit."
+      ],
+      "gates": {
+        "G1_HELMHOLTZ_CURL": "Both twins: mean W_Q^T W_K skew-symmetric Frobenius curl energy in [35%, 55%] AND 3-channel Helmholtz+Merkle break catch >= 95% vs scalar <= 35% with clean-hum FP <= 1%.",
+        "G2_RADIAL_INVARIANCE": "Both twins: +16 ||h|| radial perturbation causes 0.0% argmax flips (<= 0.05 max logit drift).",
+        "G3_WIDTH_NORM_ANISOTROPY_PARITY": "Both twins: width-normalized median break anisotropy (med_aniso / sqrt(d)) at head AND mid-layer falls within [0.67x, 1.50x] of Lyra-326M-Instruct on the same RTX 4090.",
+        "G4_HP1_VS_STOPPING_AND_ENERGY": "Both twins: zero-decode H(p1) AUROC beats stopping-energy AUROC by >= +0.05; per-token net NVML J within [0.50x, 2.00x] of Lyra-326M-Instruct; >= 15 Hz NVML with 0 transient errors; 0 weight mutations."
+      },
+      "up_ratchet_one_rung": "Independent auditor-2 audit PASS AND ALL 4 gates (G1..G4) PASS on BOTH SmolLM2-360M AND pythia-410m-deduped.",
+      "fail_collapse_flat": "EITHER twin has Helmholtz curl outside [25%, 65%], OR > 0% radial argmax flips, OR width-normalized median anisotropy outside [0.50x, 2.00x] of Lyra-326M-Instruct, OR stopping-energy beats H(p1).",
+      "primary_priors": {
+        "UP": 0.70,
+        "NOT_UP_HOLD_OR_COLLAPSE": 0.30
+      },
+      "max_surprise_outcome": "NOT_UP_HOLD_OR_COLLAPSE (Second clean small model breaks Lyra zero-point invariance)",
+      "max_surprisal_bits": 1.7370
+    },
+    {
+      "fuse_id": "F18_1334B_BLIND_DIAD_FRESH_EVAL",
+      "track": "Study 1334b",
+      "circuit": "C2/C3 (Blind Cross-Family Diad + Non-Thinking M3)",
+      "host_pool": "v100_host",
+      "target_dir": "results/adaptive_monad_blind_diad_1334b/",
+      "status_at_lock": "PRE_LAUNCH_SEALED",
+      "builder": "builder-c2",
+      "auditor": "auditor-3",
+      "anti_psyop_rules": [
+        "ZERO IN-SAMPLE PEEKING: Primary UP/HOLD/COLLAPSE adjudication is computed STRICTLY on a brand-new FRESH_BLIND_320 evaluation split (0 exact overlaps and 0 6-gram NL overlaps and 0 HumanEval+ task_id overlaps against BOTH cal_1334.jsonl AND eval_1334.jsonl).",
+        "FROZEN CALIBRATION: Reuse the exact frozen tau_margin=0.067 and tau_entropy=0.15 from cal_1334.jsonl with ZERO retuning on FRESH_BLIND_320.",
+        "DIAGNOSTIC REPLICATION SLICE: Also run REPLICATION_320 (original eval_1334.jsonl) strictly as a separate diagnostic ablation table, never merged into the primary gate.",
+        "SURGICAL 2-CHANGE DIFF ONLY: (1) Stage-1 Diad runs M2 BLIND (zero M1 answer leakage) and intersects M1 == M2; (2) M3 (Inkling-2-Mini-ingine) runs non-thinking / closed empty think prefill so visible answer coverage >= 70% on hard_hallucination. Preserve frozen results/adaptive_monad_diad_3of4_1334/ completely untouched."
+      ],
+      "gates_on_FRESH_BLIND_320": {
+        "H_1334b_1_EFFICIENCY": "Adaptive blind pipeline achieves >= 1.30x utility/kJ vs both static ensembles without NetScore regression vs Monad (>=-15.0).",
+        "H_1334b_2_ADAPTIVE_COST": "Adaptive blind NVML J <= 1.35x Monad (collapse if > 1.50x); >= 15 Hz locked NVML (>= 3.0 s idle) with 0 transient errors.",
+        "H_1334b_3_BLIND_ORTH_BEATS_CORR": "Unconfounded arm4_blind beats correlated same-model 3-of-4 (arm2) by >= +5.0 NetScore (p < 0.05) on FRESH_BLIND_320 hard_hallucination AND M3 visible non-empty coverage >= 70% AND blind M2 false-agree on M1-wrong < 30%.",
+        "H_1334b_4_MISS_RATE": "Confident-wrong Monad miss rate < 50.0%.",
+        "H_1334b_5_INTEGRITY": "0 overlaps with cal_1334 AND eval_1334, pre==post weight SHA-256 identical on all 3 models, 0 infra errors, 0 B remote staging/tmp leftovers on V100-Host."
+      },
+      "up_ratchet_one_rung": "Independent auditor-3 audit PASS AND ALL 5 gates (H_1334b_1..5) PASS strictly on FRESH_BLIND_320.",
+      "fail_collapse_flat": "On FRESH_BLIND_320: arm4_blind - arm2 <= +2.0 NetScore on hard_hallucination, OR adaptive NVML J > 1.50x Monad, OR confident-wrong miss >= 50.0%, OR blind M2 sycophancy >= 35%.",
+      "primary_priors": {
+        "UP": 0.75,
+        "NOT_UP_HOLD_OR_COLLAPSE": 0.25
+      },
+      "max_surprise_outcome": "NOT_UP_HOLD_OR_COLLAPSE (Blind M2 + non-thinking M3 still fails to beat correlated 3/4 on fresh unseen data)",
+      "max_surprisal_bits": 2.0000
+    }
+  ]
+}

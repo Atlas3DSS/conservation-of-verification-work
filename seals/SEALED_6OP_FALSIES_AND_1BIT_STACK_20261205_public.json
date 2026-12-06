@@ -1,0 +1,169 @@
+{
+  "schema_version": "atlas-sealed-6op-falsies-and-1bit-stack-v1",
+  "seal_id": "SEALED_6OP_FALSIES_AND_1BIT_STACK_20261205",
+  "created_utc": "2026-12-06T01:27:00Z",
+  "chained_seals_untouched": {
+    "seal1_batch_f13_f15_f17_f18": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+    "seal2_three_world_contingency": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+    "seal3_extreme_tails_0p1pct": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+    "seal4_forensic_rigging_shadows": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+    "seal5_cross_domain_statements_falsies": "61c00ceca5dfb8b2563a8184ed437517231b0108decc19ae18dd0edefe4c4ac8",
+    "seal6_45_pokie_hypotheses": "9a0963a26df91a7048de19eaba4d192c85de8299d5958b463e3f6ea84959be66",
+    "seal7_1bit_oracle_fuses_f19_f20": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b",
+    "blind_astro_vault_1343": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5",
+    "blind_memecoin_vault_1344": "ee3e0baeaac19fe36940726875671b34bf49c0e248177b08b1c1a39b94a2e8d9"
+  },
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "zero_peek_attestation": "Sealed strictly BEFORE receiving [SEALED_BATCH_READY_6OF6] or inspecting any result/row of F13, F15, F17, F18, F19, F20, blind_astro_noise_vault_1343, or blind_memecoin_attn_vault_1344, and BEFORE receiving the Zero-Rot Centaur Auditor (zero-rot-audit) critique.",
+  "six_operator_falsie_reduction": [
+    {
+      "op_id": "OP_1_NULL_MODEL_ILLUSION",
+      "definition": "Narrating random noise, physical absorption, neutral drift, or accidental chemistry as purpose, signal, or optimization without beating an explicit null model and proving behavioral perturbation.",
+      "formal_math": [
+        "Random-Matrix Null: E[||Skew(G)||_F^2 / ||G||_F^2] = 0.5 for i.i.d. Gaussian G",
+        "Neyman-Pearson Lemma: likelihood ratio p1(x)/p0(x) requires explicit H0",
+        "Multiple-testing Bonferroni/BH null control (H45)"
+      ],
+      "scope_wall": "Literal math; fails only if H0 is a strawman.",
+      "verified_falsies": [
+        "FALSIE_01 random-matrix ~50% skew vs Study 1333 46.4%",
+        "FALSIE_04 Kimura neutral drift / Muller ratchet",
+        "Marshall & Johnsen (2017 Phil. Trans. R. Soc. B) UV biofluorescence != proven ecological signal",
+        "Koon (1998 Appl. Opt.) polar bear dark UV fur = keratin absorption within fraction of mm, not optical fiber",
+        "Antarctic icefish (Channichthyidae) hemoglobin loss = maladaptive/neutral accident compensated by giant heart + 4x blood volume in O2-rich -1.9 C water",
+        "Schleidt (1961/2011) turkey hawk-shape falsified -> rarity habituation (-log p)",
+        "Thoen et al. (2014 Science) mantis shrimp 12 channels = coarse O(1) lookup bins, worse fine wavelength discrimination (12-25 nm)",
+        "SHADOW_6 sterile zero-friction miracle"
+      ]
+    },
+    {
+      "op_id": "OP_2_PROBE_CONTAMINATION",
+      "definition": "Unblinded handlers, dirty sampling media, positive-citation feedback, or pre-lock test peeks inject the observer's prior directly into the target measurement.",
+      "formal_math": [
+        "Pearl do-calculus & backdoor/collider bias: P(Y|X) != P(Y|do(X))",
+        "Adaptive Data Analysis holdout leakage (Dwork et al. 2015 Science)",
+        "Goodhart / Campbell proxy corruption"
+      ],
+      "scope_wall": "Literal math whenever the leaking variable lies in the modeled DAG; omitted channels hand off to OP_3.",
+      "verified_falsies": [
+        "Koko / Nim (Terrace 1979) / Facilitated Communication (Jacobson et al. 1995) Clever Hans vs Kanzi 660 blind & Romski-Sevcik independent AAC",
+        "Study 1334 prompted cross-family sycophancy (73.1% -> 17.2%, 7.8 sigma)",
+        "Lake Vostok kerosene/silicone-oil drill fluid confounding Shtarkman et al. (2013 PLOS ONE) vs sterile UV/H2O2 Lake Whillans (Christner et al. 2014 Nature)",
+        "Karst, Jones & Hoeksema (2023 Nat. Ecol. Evol.) Wood Wide Web positive-citation bias",
+        "SHADOW_1 caliper threshold-hugging & SHADOW_5 pre-lock rehearsal ghosts"
+      ]
+    },
+    {
+      "op_id": "OP_3_SENSOR_AND_DENOMINATOR_BLINDNESS",
+      "definition": "Measurement hardware, physical medium opacity, silent denominator shifts, or omitted engineering costs hide a live signal or failure mode inside ker(M).",
+      "formal_math": [
+        "Data Processing Inequality: X -> Y -> Z => I(X;Z) <= I(X;Y)",
+        "Non-trivial projection kernel: ker(M) != {0} => M(x + v) = M(x) for all v in ker(M)",
+        "Rayleigh diffraction (theta ~ lambda / D) & Nyquist bandwidth limits"
+      ],
+      "scope_wall": "Literal math; DPI bounds loss on named channels but cannot discover an unmodeled physical channel until probed outside ker(M).",
+      "verified_falsies": [
+        "Lind et al. (2013 JEB) kestrel UV vole-urine falsified: raptor lenses/corneas block UV",
+        "Arrigo et al. (2012 Science) satellites missed under-ice Arctic phytoplankton blooms by up to 10x",
+        "Randi (2023 Nature) & Ripoll-Sanchez (2023 Neuron) C. elegans static connectome missed wireless neuropeptide channel",
+        "Shlesinger & Loya (2019 Science) Red Sea coral spawning-clock desync behind 100% healthy-looking cover",
+        "Cat F3 lipid pheromone & plant GCaMP3/volatile/ultrasonic cavitation channels missed by human eyes/ears",
+        "SHADOW_2 NVML thermodynamic desync & SHADOW_3 silent denominator shift",
+        "FALSIE_16 hidden verifier authoring/canary tax & FALSIE_17 unfused kernel laziness / idle thermal drift in 1.0 Lyra",
+        "FALSIE_10 Lampson covert timing channels"
+      ]
+    },
+    {
+      "op_id": "OP_4_FALSE_UNIVERSAL_LUMPING",
+      "definition": "Extrapolating a single species, demographic slice, or benchmark distribution across distinct non-exchangeable lineages.",
+      "formal_math": [
+        "Simpson's Paradox: pooled P(Y|X) reverses sign relative to stratified P(Y|X, S=s)",
+        "de Finetti non-exchangeability failure under heterogeneous pooling"
+      ],
+      "scope_wall": "Literal math; over-stratification causes finite-N variance blowup, so cuts must follow structural lineages.",
+      "verified_falsies": [
+        "FALSIE_14 WEIRD/temperate bias: Odom (2014) 71% female birdsong, Haeri/Al-Wer Arabic Labov reversal, Mead-Freeman Samoa",
+        "FALSIE_12 5 separate cetacean families (Humpbacks vs Bowheads vs Sperm vs Orcas vs Shark Bay vertical sponging + horizontal shelling)",
+        "Burkhardt et al. (2023 Science) Ctenophora fused syncytial nerve net vs Cnidaria discrete nematocyst lineages",
+        "Brainless cognition falsies: Cassiopea sleep (Nath 2017), Clytia modular nerve net (Weissbourd 2021), Tripedalia 7.5-min rhopalial associative learning (Bielecki 2023)",
+        "Solitary cephalopod cognition (Schnell 2021, Finn 2009) & African elephant 257B cerebellum-heavy raw-count trap (Herculano-Houzel 2014)",
+        "FALSIE_02 simple-broadcast contagion (Banerjee 2013, Goel 2016) & FALSIE_08 Geniza hybrid courts (Edwards & Ogilvie 2012)",
+        "Polderman (2015) 14.5M twins / Watts (2018) / Macnamara (2023) / Yang (2018) above-floor micro-parenting washout"
+      ]
+    },
+    {
+      "op_id": "OP_5_TWO_SIDED_CORRIDOR_AND_WATERBED",
+      "definition": "Every real control dial, filter, memory archive, or boundary coupling has failure walls on BOTH ends: suppressing one error or staleness amplifies an opposite-side tax.",
+      "formal_math": [
+        "Bode Sensitivity Integral: integral_0^inf ln|S(j*omega)| d_omega = pi * sum Re(p_k) >= 0",
+        "Wolpert & Macready (1997) No Free Lunch Theorem",
+        "Neyman-Pearson ROC Type-I vs Type-II Pareto frontier"
+      ],
+      "scope_wall": "HARD SCOPE WALL: Bode is literal ONLY for continuous LTI feedback loops (structural diagnostic only in nonlinear ML/social systems); NFL holds strictly over uniform task distributions (structured locks win inside their niche while paying outside it).",
+      "verified_falsies": [
+        "FALSIE_03 weak-tie inverted-U (Rajkumar 2022) & FALSIE_05 invasional meltdown",
+        "FALSIE_06 Original Antigenic Sin (Francis 1960 / Gostic 2016) vs FALSIE_07 CLS 48h schema bypass (Tse 2007) & Study 1328b static audit decay",
+        "FALSIE_09 Haldane & May (2011) systemic ledger homogenization",
+        "FALSIE_11 Lowes (2022) DRC exit-option spousal-cooperation tax",
+        "Coral Durusdinium heat-tolerance growth/calcification tax & Cephalopod RNA-editing DNA-evolution lockdown (Liscovitch-Brauer 2017)",
+        "Tripedalia deliberate optical blur (Nilsson 2005) trading fine detail for low-pass noise rejection & Turritopsis polyp reset (Pascual-Torner 2022) wiping adult state while remaining predator-mortal",
+        "Study 1301/Study 1314 bloated prompt safety (2.98x J bloat + 43.8% false refusal) & Study 1332 F9 online saliency scoring (-60% steps at 15 kJ)"
+      ]
+    },
+    {
+      "op_id": "OP_6_HARD_PHASE_AND_CONSERVATION_CEILING",
+      "definition": "Exterior physical, thermodynamic, computability, or algebraic conservation boundaries that zero prompting, architecture cleverness, or correlated voting can cross.",
+      "formal_math": [
+        "Rice's Theorem: nontrivial semantic properties of arbitrary programs are undecidable",
+        "FLP (1985) async impossibility & Byzantine n >= 3f + 1",
+        "Sahai & Mitter Anytime Information Theory discontinuous collapse",
+        "Boltzmann/Planck thermal noise (h*nu vs k_B*T) & Landauer erasure (k_B*T*ln 2)",
+        "Geometric failure limit: 1 - (1 - eps)^N -> 1 for fixed eps > 0",
+        "Pythagorean / exact algebraic conservation: ||A||_F^2 = ||Sym(A)||_F^2 + ||Skew(A)||_F^2"
+      ],
+      "scope_wall": "Literal math whenever axioms hold. Exact closed lookups escape 1-(1-eps)^N by enforcing eps = 0 on closed keys; open-world semantics remain bounded by Rice's Theorem and shared blind spots.",
+      "verified_falsies": [
+        "Kola Superdeep Borehole (12,262 m, 180 C) found 2 Gyr dead microfossils at 6.7 km, zero living lava/180 C life (Well to Hell = 1972 film hoax); upper active limit = 122 C at 20 MPa liquid water (Takai et al. 2008 PNAS)",
+        "Lower active limit = -15 C growth / -25 C respiration inside hypersaline liquid brine veins (Mykytczuk et al. 2013 ISME J.); outside liquid phase window life shuts down into zero-compute freeze/glass storage (wood frog extracellular ice + glucose; tardigrade tun)",
+        "Mid-IR thermal signaling (Valencia-Montoya/Bellono/Pierce cycad->beetle TRPA1; Harrap 2017 bumblebees) hits h*nu ~ k_B*T opsin dark-noise wall and micrometer liquid-water opacity, confining biology to low-res TRP bolometers or 350 C vent near-IR glow (Van Dover 1989)",
+        "FALSIE_18 dual-correlated blind spots (3.10% Study 1340; 17.2% Study 1334) & Light-Cigarette open-world wall",
+        "SHADOW_4 exact sub-slice sums, Pythagorean Frobenius conservation, and GPU-invariant weight-only Lyra skew (46.03% +/- 0.25 pp)"
+      ]
+    }
+  ],
+  "composable_1bit_fuse_stack_laws_and_falsies": {
+    "completeness_claim": "By Post's Functional Completeness Theorem, stacking isolated 1-bit oracle rooms (ROOM_STAY=1 / ROOM_POOF=0) through pure Boolean combiner trays ({AND, NOT} or {k-of-n, NOT}) expresses any finite Boolean predicate while exposing strictly 1 bit on the top lid.",
+    "four_hard_falsies_killing_naive_stacks": [
+      {
+        "id": "STACK_FALSIE_1_ADAPTIVE_20_QUESTIONS",
+        "theorem": "Dwork et al. (2015 Science) Adaptive Data Analysis / Reusable Holdout",
+        "failure": "Reusing an unburned bottom leaf tray across k adaptive 1-bit queries leaks k bits and overfits the holdout.",
+        "mandatory_lock": "1-shot SQLite CAS burn (0 -> 1) per leaf vault on first real touch (or formal DP Thresholdout budget)."
+      },
+      {
+        "id": "STACK_FALSIE_2_SERIES_AND_OR_BLOWUP",
+        "theorem": "Moore & Shannon (1956 J. Franklin Inst.) Reliable Circuits Using Less Reliable Relays",
+        "failure": "Tall pure-AND towers blow up false-rejects via 1-(1-alpha)^m (m=10, alpha=5% -> 40.1% true-signal kill); wide pure-OR layers blow up false-passes via 1-(1-beta)^m.",
+        "mandatory_lock": "Use alternating k-of-n / majority / hammock (AND-of-OR) layers rather than unguarded tall AND or wide OR towers."
+      },
+      {
+        "id": "STACK_FALSIE_3_SHARED_SUBSTRATE_CORRELATION",
+        "theorem": "FALSIE_18 / Moore-Shannon independence axiom violation",
+        "failure": "Stacking multiple trays backed by the same dataset, model family, or sensor ker(M) produces rho ~ 1 correlated errors and zero reliability amplification.",
+        "mandatory_lock": "Parallel redundancy requires strictly disjoint substrates / orthogonal sensors / independent lineages."
+      },
+      {
+        "id": "STACK_FALSIE_4_SHORT_CIRCUIT_TIMING_LEAK",
+        "theorem": "Lampson (1973) covert timing channel",
+        "failure": "Short-circuiting an AND/OR stack on early leaf failure leaks which leaf died via wall-clock duration, breaking the 1-bit contract.",
+        "mandatory_lock": "Oblivious unconditional evaluation of every leaf tray; Stage-1 emits top-lid 1-bit ONLY; per-tray autopsies sealed behind burned Stage-2."
+      }
+    ]
+  },
+  "self_falsification_kill_rules": {
+    "on_6op_reduction": "If the Zero-Rot Centaur Auditor (zero-rot-audit) proves >= 2 of OP_1..OP_6 collapse cleanly into one another OR identifies >= 2 mathematically orthogonal failure operators absent from OP_1..OP_6 (e.g. Type-M/S underpowered exaggeration, numerical ill-conditioning, selection truncation, copula tail-collapse), accept the revision openly without defensive retconning.",
+    "on_1bit_stack_dag": "If a pure-Python 1-bit tray-stack DAG fails oblivious timing invariance, leaks multi-bit state in Stage 1, or improves zero real-world verification power over existing Centaur v0.2.0 modules, drop or fold it cleanly.",
+    "on_anti_numerology_H45": "Zero dimensionless physical constants (alpha^-1 = 137.036, mp/me = 1836.15, alpha_G) appear in OP_1..OP_6 or the 1-bit stack laws."
+  }
+}
