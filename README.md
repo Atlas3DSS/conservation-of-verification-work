@@ -43,3 +43,7 @@ What `verify_paper_claims.py` recomputes directly from raw logs on disk:
 | [evidence/PROVENANCE_AND_REDACTION_MANIFEST.json](evidence/PROVENANCE_AND_REDACTION_MANIFEST.json) | Source-to-repo SHA-256 provenance log documenting exact byte-identical files and `GPU_UUID_REDACTED_ONLY` scrubs |
 
 **Epistemic boundary:** Passing every automated verification check confirms internal arithmetic, file integrity, and measured experimental boundaries only (`certifies_zero_unknowns = false`).
+
+---
+
+*Open frontier questions & prior-art calls: [nulspec.com/questions](https://nulspec.com/questions/) · Minimal Viable Corpus v1.1 (`btih:6bb952396faccd6d30d9b3e5b76d51b30582cc0b`) — pointers to earlier work or concrete counterexamples are welcome.*
