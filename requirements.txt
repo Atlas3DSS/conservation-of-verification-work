@@ -1,0 +1,3 @@
+# Zero external runtime or test dependencies.
+# Requires Python >= 3.10 standard library only
+# (hashlib, json, math, pathlib, sqlite3, struct, sys, unittest).

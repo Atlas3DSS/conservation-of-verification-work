@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0,<80.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conservation-of-verification-work"
+version = "1.0.0"
+description = "Pre-locked empirical falsifications, raw GPU/SQLite verification logs, and zero-dependency offline claim verifier for Conservation of Verification Work."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Atlas 3DSS" },
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Atlas3DSS/conservation-of-verification-work"
+
+[project.scripts]
+verify-paper-claims = "verify_paper_claims:main"
+
+[tool.setuptools]
+py-modules = ["verify_paper_claims"]
